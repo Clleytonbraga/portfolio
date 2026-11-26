@@ -18,15 +18,15 @@ window.SECTIONS = [
 
   { num: '02', accent: '#5fd49a', keywords: ['Estratégia', 'Design', 'Resultados'],
     title: 'Produto web', href: null, /* lista inline dos cases no painel (tpl-produto) */
-    img: 'cases/bpx/assets/jornada.webp', body: 'tpl-cases', variant: 'col--cases' },
+    img: 'cases/automacao-ia/assets/hero.webp', body: 'tpl-cases', variant: 'col--cases' },
 
   { num: '03', accent: '#ec6a7f', keywords: ['Jogos', 'Experiências', 'Interação'],
     title: 'Gamificação', href: null,
-    img: 'cases/sao-braz/assets/aba4-games.webp', body: 'tpl-games', variant: 'col--cases' },
+    img: 'cases/game-design/assets/maizena.webp', body: 'tpl-games', variant: 'col--cases' },
 
   { num: '04', accent: '#eea25c', keywords: ['Ferramentas', 'Fluxos', 'Dados'],
     title: 'SaaS e apps', href: null,
-    img: 'cases/outros-projetos/assets/aba3-overlay.webp', body: 'tpl-saas', variant: 'col--cases' },
+    img: 'cases/feedback-org/assets/hero.webp', body: 'tpl-saas', variant: 'col--cases' },
 
   { num: '05', accent: '#a98bf0', keywords: ['Conexões', 'Oportunidades', 'Novos desafios'],
     title: 'Vamos conversar?', href: null, img: null, body: 'tpl-contato', variant: 'col--form' }

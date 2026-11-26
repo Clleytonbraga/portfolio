@@ -103,6 +103,24 @@ body.lb-lock{ overflow:hidden; }
 .lb-thumb:hover{ opacity:.8; } .lb-thumb.active{ opacity:1; border-color:var(--accent); }
 @media(max-width:720px){ .lb-img{ max-height:62vh; } .lb-arrow{ width:40px; height:40px; } .lb-thumb{ width:92px; height:54px; } }
 @media(prefers-reduced-motion:reduce){ .lb,.lb-img{ transition:none; } }
+
+/* Outros projetos — modelo B: próximo case em destaque (revisão do canvas) */
+.ob{ margin-top:24px; display:grid; grid-template-columns:1fr 1fr; gap:18px; }
+.ob a{ color:var(--fg); text-decoration:none; border:1px solid var(--line); border-radius:24px; background:var(--panel); overflow:hidden; transition:border-color .15s, transform .15s; }
+.ob a:hover{ border-color:var(--accent); transform:translateY(-2px); }
+.ob .big{ grid-column:1/-1; display:grid; grid-template-columns:1.3fr 1fr; min-height:360px; }
+.ob .th{ display:block; position:relative; background:#000; min-height:100%; }
+.ob .th img{ position:absolute; inset:0; width:100%; height:100%; object-fit:cover; display:block; }
+.ob .bd{ display:flex; flex-direction:column; justify-content:center; gap:12px; padding:40px; }
+.ob .k{ font-size:12px; font-weight:700; letter-spacing:.12em; text-transform:uppercase; color:var(--accent); }
+.ob .big b{ font-size:36px; letter-spacing:-.02em; } .ob p{ margin:0; color:var(--muted); font-size:16px; line-height:1.5; }
+.ob .tg{ font-size:14px; color:var(--fg); opacity:.8; }
+.ob .cta{ margin-top:12px; align-self:flex-start; display:inline-flex; align-items:center; gap:10px; height:48px; padding:0 22px; border-radius:999px; background:var(--accent); color:#111; font-weight:700; font-size:15px; white-space:nowrap; }
+.ob .cta svg{ width:18px; height:18px; }
+.ob .sm{ display:grid; grid-template-columns:180px 1fr auto; align-items:center; gap:20px; padding-right:24px; min-height:120px; }
+.ob .sm b{ font-size:20px; } .ob .sm p{ font-size:14px; margin-top:4px; }
+.ob .ar{ color:var(--accent); } .ob .ar svg{ width:22px; height:22px; }
+@media(max-width:720px){ .ob{ grid-template-columns:1fr; } .ob .big{ grid-template-columns:1fr; } .ob .big .th{ aspect-ratio:16/9; min-height:0; } .ob .bd{ padding:24px; } .ob .big b{ font-size:28px; } .ob .sm{ grid-template-columns:110px 1fr auto; min-height:96px; } }
 </style>
 <script type="application/ld+json">
 {
@@ -249,20 +267,7 @@ body.lb-lock{ overflow:hidden; }
 
   <section>
     <h2>Outros projetos</h2>
-    <div class="gcards">
-      <a class="gcard" href="../hub-promocoes/">
-        <span class="gthumb" style="background-image:url(../hub-promocoes/assets/hero.webp)"></span>
-        <span class="gbody"><span class="gtop"><b>Hub de Promoções</b><p>Produto web · CMS e analytics</p></span><span class="gfoot"><span class="garrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M9 7h8v8"/></svg></span></span></span>
-      </a>
-      <a class="gcard" href="../feedback-org/">
-        <span class="gthumb" style="background-image:url(../feedback-org/assets/feedback-hero.webp)"></span>
-        <span class="gbody"><span class="gtop"><b>Feedback ORG</b><p>SaaS · pesquisa de clima</p></span><span class="gfoot"><span class="garrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M9 7h8v8"/></svg></span></span></span>
-      </a>
-      <a class="gcard" href="../sao-joao-2k25/">
-        <span class="gthumb" style="background-image:url(../sao-joao-2k25/assets/hero-magnific.webp)"></span>
-        <span class="gbody"><span class="gtop"><b>App São João 2K25</b><p>App de evento — programação e mapa</p></span><span class="gfoot"><span class="garrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M9 7h8v8"/></svg></span></span></span>
-      </a>
-    </div>
+    <div class="ob"><a class="big" href="../hub-promocoes/"><span class="th"><img src="../hub-promocoes/assets/hero.webp" alt="Capa do case Hub de Promoções" loading="lazy"></span><span class="bd"><span class="k">Próximo case</span><b>Hub de Promoções</b><span class="tg">Produto web · CMS e analytics</span><p>Desenhei a vitrine de promoções, o CMS usado para gerenciar os cards e o painel de dados.</p><span class="cta">Ver case <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span></span></a><a class="sm" href="../feedback-org/"><span class="th"><img src="../feedback-org/assets/feedback-hero.webp" alt="Capa do case Feedback ORG" loading="lazy"></span><span><b>Feedback ORG</b><p>SaaS · pesquisa de clima</p></span><span class="ar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span></a><a class="sm" href="../sao-joao-2k25/"><span class="th"><img src="../sao-joao-2k25/assets/hero-magnific.webp" alt="Capa do case App São João 2K25" loading="lazy"></span><span><b>App São João 2K25</b><p>App de evento — programação e mapa</p></span><span class="ar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span></a></div>
   </section>
 
 </main>

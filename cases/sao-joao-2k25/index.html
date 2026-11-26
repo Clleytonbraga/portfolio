@@ -104,6 +104,33 @@ body.lb-lock{ overflow:hidden; }
 .lb-thumb:hover{ opacity:.8; } .lb-thumb.active{ opacity:1; border-color:var(--accent); }
 @media(max-width:720px){ .lb-arrow{ width:40px; height:40px; } }
 @media(prefers-reduced-motion:reduce){ .lb,.lb-img{ transition:none; } }
+
+/* TELAS — telas completas com rolagem lateral (revisão do canvas, modelo C) */
+.fl{ margin-top:28px; display:flex; gap:28px; align-items:flex-start; overflow-x:auto; scroll-snap-type:x mandatory; padding:32px; border-radius:28px; background:#101114; border:1px solid var(--line); }
+.fl figure{ margin:0; flex:0 0 250px; scroll-snap-align:start; }
+.fl figcaption{ font-size:12px; font-weight:700; letter-spacing:.1em; text-transform:uppercase; color:var(--muted); margin-bottom:12px; }
+.fl figcaption span{ color:var(--accent); margin-right:6px; }
+.fl img{ display:block; width:100%; height:auto; border-radius:18px; box-shadow:0 0 0 1px var(--line); }
+.fl-hint{ margin:14px 0 0; font-size:13px; color:var(--muted); }
+@media(max-width:720px){ .fl{ padding:20px; gap:18px; } .fl figure{ flex-basis:200px; } }
+
+/* Outros projetos — modelo B: próximo case em destaque (revisão do canvas) */
+.ob{ margin-top:24px; display:grid; grid-template-columns:1fr 1fr; gap:18px; }
+.ob a{ color:var(--fg); text-decoration:none; border:1px solid var(--line); border-radius:24px; background:var(--panel); overflow:hidden; transition:border-color .15s, transform .15s; }
+.ob a:hover{ border-color:var(--accent); transform:translateY(-2px); }
+.ob .big{ grid-column:1/-1; display:grid; grid-template-columns:1.3fr 1fr; min-height:360px; }
+.ob .th{ display:block; position:relative; background:#000; min-height:100%; }
+.ob .th img{ position:absolute; inset:0; width:100%; height:100%; object-fit:cover; display:block; }
+.ob .bd{ display:flex; flex-direction:column; justify-content:center; gap:12px; padding:40px; }
+.ob .k{ font-size:12px; font-weight:700; letter-spacing:.12em; text-transform:uppercase; color:var(--accent); }
+.ob .big b{ font-size:36px; letter-spacing:-.02em; } .ob p{ margin:0; color:var(--muted); font-size:16px; line-height:1.5; }
+.ob .tg{ font-size:14px; color:var(--fg); opacity:.8; }
+.ob .cta{ margin-top:12px; align-self:flex-start; display:inline-flex; align-items:center; gap:10px; height:48px; padding:0 22px; border-radius:999px; background:var(--accent); color:#111; font-weight:700; font-size:15px; white-space:nowrap; }
+.ob .cta svg{ width:18px; height:18px; }
+.ob .sm{ display:grid; grid-template-columns:180px 1fr auto; align-items:center; gap:20px; padding-right:24px; min-height:120px; }
+.ob .sm b{ font-size:20px; } .ob .sm p{ font-size:14px; margin-top:4px; }
+.ob .ar{ color:var(--accent); } .ob .ar svg{ width:22px; height:22px; }
+@media(max-width:720px){ .ob{ grid-template-columns:1fr; } .ob .big{ grid-template-columns:1fr; } .ob .big .th{ aspect-ratio:16/9; min-height:0; } .ob .bd{ padding:24px; } .ob .big b{ font-size:28px; } .ob .sm{ grid-template-columns:110px 1fr auto; min-height:96px; } }
 </style>
 <script type="application/ld+json">
 {
@@ -207,7 +234,7 @@ body.lb-lock{ overflow:hidden; }
     <div class="pipe">
       <div class="pipe-visual">
         <figure class="pipe-final shot" style="margin:0">
-          <img src="assets/hero.webp" alt="Três telas do app: mapa, home e programação">
+          <img src="assets/app-sao-joao-2k25-telas-mapa-home-programacao.webp" alt="Três telas do app São João 2K25 de frente: mapa do evento, home e programação" width="1800" height="1125">
         </figure>
         <p class="pipe-cap">Mapa, home e programação.</p>
       </div>
@@ -228,19 +255,17 @@ body.lb-lock{ overflow:hidden; }
 
   <section>
     <h2>Telas</h2>
-    <p class="muted">O fluxo do usuário, da abertura do app ao conteúdo do evento: onboarding, acesso à conta, home, programação, mapa, missões e notícias. Deslize para ver mais telas. Toque para ampliar.</p>
-    <div class="carousel">
-      <figure class="slide shot"><img src="assets/sj-splash.webp" alt="Onboarding do app São João" loading="lazy"><figcaption>Onboarding · boas-vindas e introdução.</figcaption></figure>
-      <figure class="slide shot"><img src="assets/sj-login.webp" alt="Login" loading="lazy"><figcaption>Login · opções de acesso.</figcaption></figure>
-      <figure class="slide shot"><img src="assets/sj-registro.webp" alt="Cadastro" loading="lazy"><figcaption>Cadastro · criação da conta.</figcaption></figure>
-      <figure class="slide shot"><img src="assets/sj-home.webp" alt="Home do app" loading="lazy"><figcaption>Home · calendário, destaques e acessos rápidos.</figcaption></figure>
-      <figure class="slide shot"><img src="assets/sj-menu.webp" alt="Menu" loading="lazy"><figcaption>Menu · acesso às áreas do app.</figcaption></figure>
-      <figure class="slide shot"><img src="assets/sj-programacao.webp" alt="Programação" loading="lazy"><figcaption>Programação · atrações do dia.</figcaption></figure>
-      <figure class="slide shot"><img src="assets/sj-mapa.webp" alt="Mapa do evento" loading="lazy"><figcaption>Mapa · locais e opções próximas.</figcaption></figure>
-      <figure class="slide shot"><img src="assets/sj-missoes.webp" alt="Missões e conquistas" loading="lazy"><figcaption>Missões · atividades e conquistas.</figcaption></figure>
-      <figure class="slide shot"><img src="assets/sj-noticia.webp" alt="Notícia" loading="lazy"><figcaption>Notícia · conteúdo do evento.</figcaption></figure>
-      <figure class="slide shot"><img src="assets/sj-patrocinadores.webp" alt="Patrocinador" loading="lazy"><figcaption>Patrocinador · espaço da marca.</figcaption></figure>
-    </div>
+    <p class="muted">O fluxo do usuário, da abertura do app ao conteúdo do evento: onboarding, acesso à conta, home, programação, mapa, missões e notícias. Toque para ampliar.</p>
+    <div class="fl">
+      <figure class="shot"><figcaption><span>01</span>Home</figcaption><img src="assets/telas/app-sao-joao-2k25-home.webp" alt="Home do app São João 2K25: destaques, acessos rápidos, programação, missões, notícias e patrocinadores" loading="lazy"></figure>
+      <figure class="shot"><figcaption><span>02</span>Programação</figcaption><img src="assets/telas/app-sao-joao-2k25-programacao.webp" alt="Programação do São João 2K25 por dia e palco" loading="lazy"></figure>
+      <figure class="shot"><figcaption><span>03</span>Atração</figcaption><img src="assets/telas/app-sao-joao-2k25-atracao.webp" alt="Página de atração com horário, palco e endereço" loading="lazy"></figure>
+      <figure class="shot"><figcaption><span>04</span>Mapa</figcaption><img src="assets/telas/app-sao-joao-2k25-mapa.webp" alt="Mapa do evento com busca, filtros e pontos do Parque do Povo" loading="lazy"></figure>
+      <figure class="shot"><figcaption><span>05</span>Missões</figcaption><img src="assets/telas/app-sao-joao-2k25-missoes.webp" alt="Missão Explorador Junino com passos e conquista" loading="lazy"></figure>
+      <figure class="shot"><figcaption><span>06</span>Notícia</figcaption><img src="assets/telas/app-sao-joao-2k25-noticia.webp" alt="Notícia do evento: show de fogos no Parque do Povo" loading="lazy"></figure>
+      <figure class="shot"><figcaption><span>07</span>Patrocinador</figcaption><img src="assets/telas/app-sao-joao-2k25-patrocinador.webp" alt="Página de patrocinador com espaço da marca e endereço" loading="lazy"></figure>
+      </div>
+    <p class="fl-hint">Telas inteiras, do topo ao rodapé. Deslize para o lado para ver todas.</p>
   </section>
 
   <section>
@@ -254,20 +279,7 @@ body.lb-lock{ overflow:hidden; }
 
   <section>
     <h2>Outros projetos</h2>
-    <div class="gcards">
-      <a class="gcard" href="../hub-promocoes/">
-        <span class="gthumb" style="background-image:url(../hub-promocoes/assets/hero.webp)"></span>
-        <span class="gbody"><span class="gtop"><b>Hub de Promoções</b><p>Produto web · CMS e analytics</p></span><span class="gfoot"><span class="garrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M9 7h8v8"/></svg></span></span></span>
-      </a>
-      <a class="gcard" href="../feedback-org/">
-        <span class="gthumb" style="background-image:url(../feedback-org/assets/feedback-hero.webp)"></span>
-        <span class="gbody"><span class="gtop"><b>Feedback ORG</b><p>SaaS · pesquisa de clima</p></span><span class="gfoot"><span class="garrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M9 7h8v8"/></svg></span></span></span>
-      </a>
-      <a class="gcard" href="../hub2/">
-        <span class="gthumb" style="background-image:url(../hub2/assets/dashboard.webp)"></span>
-        <span class="gbody"><span class="gtop"><b>HUB2</b><p>SaaS · gestão para agências</p></span><span class="gfoot"><span class="garrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M9 7h8v8"/></svg></span></span></span>
-      </a>
-    </div>
+    <div class="ob"><a class="big" href="../hub-promocoes/"><span class="th"><img src="../hub-promocoes/assets/hero.webp" alt="Capa do case Hub de Promoções" loading="lazy"></span><span class="bd"><span class="k">Próximo case</span><b>Hub de Promoções</b><span class="tg">Produto web · CMS e analytics</span><p>Desenhei a vitrine de promoções, o CMS usado para gerenciar os cards e o painel de dados.</p><span class="cta">Ver case <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span></span></a><a class="sm" href="../feedback-org/"><span class="th"><img src="../feedback-org/assets/feedback-hero.webp" alt="Capa do case Feedback ORG" loading="lazy"></span><span><b>Feedback ORG</b><p>SaaS · pesquisa de clima</p></span><span class="ar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span></a><a class="sm" href="../hub2/"><span class="th"><img src="../hub2/assets/dashboard.webp" alt="Capa do case HUB2" loading="lazy"></span><span><b>HUB2</b><p>SaaS · gestão para agências</p></span><span class="ar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span></a></div>
   </section>
 
 </main>
