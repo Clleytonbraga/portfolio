@@ -1,0 +1,297 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cover automation with AI · Web product | Cleyton Braga</title>
+<meta name="description" content="AI pipeline that creates and publishes the catalog covers: from 904 covers in 6 months to over 3,000 in 3 weeks.">
+<!-- Open Graph / preview de compartilhamento -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Cleyton Braga">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="Cover automation with AI · Web product | Cleyton Braga">
+<meta property="og:description" content="AI pipeline that creates and publishes the catalog covers: from 904 covers in 6 months to over 3,000 in 3 weeks.">
+<meta property="og:url" content="https://cleytonbraga.com/en/cases/automacao-ia/">
+<meta property="og:image" content="https://cleytonbraga.com/cases/automacao-ia/assets/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Cover automation with AI · case study by Cleyton Braga">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Cover automation with AI · Web product | Cleyton Braga">
+<meta name="twitter:description" content="AI pipeline that creates and publishes the catalog covers: from 904 covers in 6 months to over 3,000 in 3 weeks.">
+<meta name="twitter:image" content="https://cleytonbraga.com/cases/automacao-ia/assets/og.jpg">
+<link rel="canonical" href="https://cleytonbraga.com/en/cases/automacao-ia/">
+<link rel="alternate" hreflang="pt-BR" href="https://cleytonbraga.com/cases/automacao-ia/">
+<link rel="alternate" hreflang="en" href="https://cleytonbraga.com/en/cases/automacao-ia/">
+<link rel="alternate" hreflang="x-default" href="https://cleytonbraga.com/cases/automacao-ia/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+
+<link rel="stylesheet" href="../../../styles.css?v=70">
+<style>:root{ --accent:#5fd49a; }
+
+
+/* hero: tratamento padrão (véu + sombras) vem do styles.css compartilhado */
+/* RESUMO — 2 colunas (label verde + texto) */
+.resumo{ display:grid; grid-template-columns:200px 1fr; gap:40px; align-items:start;
+  padding:38px 0; }
+.resumo-label{ color:var(--accent); font-size:13px; font-weight:700; letter-spacing:.12em; }
+.resumo-label::after{ content:""; display:block; width:28px; height:3px; border-radius:2px;
+  background:var(--accent); margin-top:10px; }
+.resumo p{ margin:0; font-size:17px; line-height:1.6; }
+
+/* ANTES E DEPOIS */
+.cmp{ display:grid; grid-template-columns:1fr 1fr; gap:16px; margin-top:4px; }
+.cmp>div{ background:var(--panel); border:1px solid var(--line); border-radius:var(--r); padding:22px 24px; }
+.cmp .good{ border-color:color-mix(in srgb,var(--accent) 45%,var(--line));
+  background:color-mix(in srgb,var(--accent) 6%,var(--panel)); }
+.cmp h3{ margin:0 0 14px; font-size:18px; }
+.cmp .good h3{ color:var(--accent); }
+.cmp ul{ list-style:none; margin:0; padding:0; }
+.cmp li{ display:flex; gap:12px; padding:6px 0; color:var(--muted); font-size:15px; }
+.cmp li::before{ content:"—"; color:var(--muted); }
+.cmp .good li::before{ content:"✓"; color:var(--accent); }
+
+/* PIPELINE — "Da referência crua à capa publicada" */
+.pipe{ display:grid; grid-template-columns:400px 1fr; gap:48px; align-items:stretch; margin-top:4px; }
+.pipe-visual{ display:flex; flex-direction:column; justify-content:center; }
+.pipe-row{ display:flex; align-items:center; gap:20px; }
+.pipe-layers{ display:grid; gap:4px; }
+.pipe-layers img{ width:104px; height:auto; display:block; }
+.pipe-arrow{ color:var(--muted); font-size:26px; line-height:1; }
+.pipe-final img{ width:225px; aspect-ratio:3/4; object-fit:cover; border-radius:18px; display:block; border:1px solid var(--line); }
+.pipe-cap{ color:var(--muted); font-size:14px; margin-top:16px; text-align:center; max-width:339px; }
+.steps{ list-style:none; margin:0; padding:0; }
+.steps li{ display:flex; gap:16px; padding:18px 0; border-top:1px solid var(--line); }
+.steps li:first-child{ border-top:0; padding-top:0; }
+.step-n{ flex:0 0 34px; height:34px; border-radius:999px; display:grid; place-items:center;
+  font-weight:700; font-size:15px; color:var(--c,var(--accent));
+  border:1px solid color-mix(in srgb,var(--c,var(--accent)) 45%,transparent);
+  background:color-mix(in srgb,var(--c,var(--accent)) 14%,transparent); }
+.steps li:nth-child(1){ --c:#5fb0ff } .steps li:nth-child(2){ --c:#5fd49a }
+.steps li:nth-child(3){ --c:#8ee06b } .steps li:nth-child(4){ --c:#f2c14e }
+.steps li:nth-child(5){ --c:#f07ca8 }
+.step-b b{ display:block; font-size:16px; line-height:1.3; }
+.step-b span{ display:block; color:var(--muted); font-size:14px; margin-top:4px; }
+.pipe-tools{ display:flex; flex-wrap:wrap; gap:10px; margin-top:30px; }
+.chip{ display:inline-flex; align-items:center; gap:9px; border:1px solid var(--line);
+  border-radius:999px; padding:7px 14px; font-size:13px; }
+.chip::before{ content:""; width:7px; height:7px; border-radius:50%; background:var(--c,var(--accent)); }
+.chip:nth-child(1){ --c:#f2c14e } .chip:nth-child(2){ --c:#f07ca8 }
+.chip:nth-child(3){ --c:#b18cff } .chip:nth-child(4){ --c:#5fd49a }
+.chip span{ color:var(--muted); }
+
+/* RESULTADO */
+.stats{ display:grid; grid-template-columns:repeat(3,1fr); gap:16px; margin:4px 0; }
+.stat{ background:var(--panel); border:1px solid var(--line); border-radius:var(--r); padding:26px 24px; }
+.stat b{ display:block; font-weight:700; font-size:clamp(21px,2.1vw,29px); letter-spacing:-.02em; color:var(--fg); white-space:nowrap; }
+.stat b .g{ color:var(--accent); display:inline; font-size:inherit; }
+.stat span{ display:block; color:var(--muted); font-size:14px; margin-top:12px; line-height:1.45; }
+
+/* TELAS — placeholder neutro (trocar por screenshot do pipeline, arte neutra) */
+.telas-ph{ aspect-ratio:16/9; display:grid; place-items:center;
+  background:repeating-linear-gradient(45deg,#15171c,#15171c 11px,#121318 11px,#121318 22px); }
+.telas-ph span{ font-size:12.5px; font-weight:700; letter-spacing:.08em; text-transform:uppercase; color:var(--muted);
+  border:1px dashed color-mix(in srgb,var(--fg) 22%,transparent); border-radius:999px; padding:7px 15px; background:color-mix(in srgb,var(--panel) 70%,transparent); }
+
+/* Outros projetos: 3 cards iguais, imagem larga (como no Figma), título branco */
+.grid{ grid-template-columns:repeat(3,1fr); }
+.grid .card .thumb{ aspect-ratio:37/13; }
+.grid .card h3{ color:var(--fg); }
+
+@media(max-width:860px){
+  .pipe{ grid-template-columns:1fr; gap:28px; }
+  .pipe-layers img{ width:88px; }
+  .pipe-final img{ width:188px; }
+  .pipe-cap{ text-align:left; }
+}
+@media(max-width:720px){
+  .resumo{ grid-template-columns:1fr; gap:16px; }
+  .stats{ grid-template-columns:1fr; }
+  .cmp{ grid-template-columns:1fr; }
+  .grid{ grid-template-columns:1fr; }
+}
+
+/* Outros projetos — modelo B: próximo case em destaque (revisão do canvas) */
+.ob{ margin-top:24px; display:grid; grid-template-columns:1fr 1fr; gap:18px; }
+.ob a{ color:var(--fg); text-decoration:none; border:1px solid var(--line); border-radius:24px; background:var(--panel); overflow:hidden; transition:border-color .15s, transform .15s; }
+.ob a:hover{ border-color:var(--accent); transform:translateY(-2px); }
+.ob .big{ grid-column:1/-1; display:grid; grid-template-columns:1.3fr 1fr; min-height:360px; }
+.ob .th{ display:block; position:relative; background:#000; min-height:100%; }
+.ob .th img{ position:absolute; inset:0; width:100%; height:100%; object-fit:cover; display:block; }
+.ob .bd{ display:flex; flex-direction:column; justify-content:center; gap:12px; padding:40px; }
+.ob .k{ font-size:12px; font-weight:700; letter-spacing:.12em; text-transform:uppercase; color:var(--accent); }
+.ob .big b{ font-size:36px; letter-spacing:-.02em; } .ob p{ margin:0; color:var(--muted); font-size:16px; line-height:1.5; }
+.ob .tg{ font-size:14px; color:var(--fg); opacity:.8; }
+.ob .cta{ margin-top:12px; align-self:flex-start; display:inline-flex; align-items:center; gap:10px; height:48px; padding:0 22px; border-radius:999px; background:var(--accent); color:#111; font-weight:700; font-size:15px; white-space:nowrap; }
+.ob .cta svg{ width:18px; height:18px; }
+.ob .sm{ display:grid; grid-template-columns:180px 1fr auto; align-items:center; gap:20px; padding-right:24px; min-height:120px; }
+.ob .sm b{ font-size:20px; } .ob .sm p{ font-size:14px; margin-top:4px; }
+.ob .ar{ color:var(--accent); } .ob .ar svg{ width:22px; height:22px; }
+@media(max-width:720px){ .ob{ grid-template-columns:1fr; } .ob .big{ grid-template-columns:1fr; } .ob .big .th{ aspect-ratio:16/9; min-height:0; } .ob .bd{ padding:24px; } .ob .big b{ font-size:28px; } .ob .sm{ grid-template-columns:110px 1fr auto; min-height:96px; } }
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "CreativeWork",
+      "name": "Cover automation with AI",
+      "url": "https://cleytonbraga.com/en/cases/automacao-ia/",
+      "creator": {
+        "@id": "https://cleytonbraga.com/#cleyton"
+      },
+      "inLanguage": "en",
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://cleytonbraga.com/cases/automacao-ia/assets/og.jpg",
+        "width": 1200,
+        "height": 630
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://cleytonbraga.com/en/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Case studies",
+          "item": "https://cleytonbraga.com/en/cases/cases-de-sucesso/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Cover automation with AI"
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+
+<header class="topbar"><div class="wrap">
+  <span class="brand">
+    <a class="name" href="../../">Cleyton Braga</a>
+    <span class="dash">|</span>
+    <span class="role">UX/UI &amp; Product Designer</span>
+  </span>
+  <nav>
+    <a class="btn-lang" href="../../../cases/automacao-ia/" hreflang="pt-BR" lang="pt-BR" aria-label="Ver em português" title="Ver em português">PT</a>
+    <a class="btn-cv" href="../../../assets/curriculo-en.pdf" download="Cleyton_Braga_CV_2026_EN.pdf">Download résumé ↓</a>
+  </nav>
+</div></header>
+<nav class="crumbs" aria-label="You are in"><div class="wrap">
+  <a class="crumb-back" href="../../" onclick="if(history.length>1){history.back();return false;}" aria-label="Back" title="Back"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+  <ol class="crumb-trail">
+    <li><a href="../../">Home</a></li>
+    <li aria-current="page">Cover automation with AI</li>
+  </ol>
+</div></nav>
+
+<section class="fold" style="--bg:url(cases/automacao-ia/assets/hero.webp)">
+  <div class="fold-inner wrap">
+    <span class="eyebrow">02 · Web product · Automation</span>
+    <h1>Cover automation with AI</h1>
+    <p class="fold-sub">From 904 covers in six months to over 3,000 in three weeks.</p>
+    <dl class="fold-info">
+      <div><dt>My role</dt><dd>Idea, flow design, and implementation</dd></div>
+      <div><dt>Tools</dt><dd>Claude Code · Figma · Magnific</dd></div>
+      <div><dt>Product</dt><dd>Site game catalog</dd></div>
+      <div><dt>Period</dt><dd>2026</dd></div>
+    </dl>
+  </div>
+</section>
+
+<main class="wrap">
+
+  <!-- RESUMO -->
+  <div class="resumo">
+    <div class="resumo-label">SUMMARY</div>
+    <p>The game catalog needed thousands of covers updated in four formats. The manual process involved creation, adaptation, and publishing in the backoffice. I designed and implemented an AI workflow that finds references, prepares the compositions, builds the files in Figma, and publishes the covers. The operation, previously handled by four people, is now overseen by one.</p>
+  </div>
+
+  <section>
+    <h2>The problem</h2>
+    <p class="muted">Each game needed images in 3:4, 1:1, 9:16, and 16:9. The work meant adapting the art, organizing files, and repeating uploads.</p>
+    <p class="muted">In six months, the manual process had delivered 904 covers, while the catalog still had thousands of titles to update.</p>
+  </section>
+
+  <section>
+    <h2>Before and after</h2>
+    <div class="cmp">
+      <div><h3>Manual</h3><ul><li>Four people on operations</li><li>Repeated upload for each format</li><li>904 covers in six months</li></ul></div>
+      <div class="good"><h3>With the pipeline</h3><ul><li>One person on operations</li><li>Direct publishing to the backoffice</li><li>Over 3,000 covers in three weeks</li></ul></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>From raw reference to published cover</h2>
+    <div class="pipe">
+      <div class="pipe-visual">
+        <div class="pipe-row">
+          <div class="pipe-layers">
+            <img src="../../../cases/automacao-ia/assets/layer1.webp" alt="Background layer">
+            <img src="../../../cases/automacao-ia/assets/layer2.webp" alt="Character layer">
+            <img src="../../../cases/automacao-ia/assets/layer3.webp" alt="Logo layer">
+          </div>
+          <span class="pipe-arrow" aria-hidden="true">→</span>
+          <div class="pipe-final"><img src="../../../cases/automacao-ia/assets/thumb-final.webp" alt="Final assembled cover"></div>
+        </div>
+        <p class="pipe-cap">1 cover · 3 layers · 4 formats</p>
+      </div>
+      <ol class="steps">
+        <li><span class="step-n">1</span><div class="step-b"><b>Scans the catalog</b><span>Finds the covers that are off-standard.</span></div></li>
+        <li><span class="step-n">2</span><div class="step-b"><b>Finds references</b><span>Pulls the original art from each studio's site.</span></div></li>
+        <li><span class="step-n">3</span><div class="step-b"><b>Separates the layers</b><span>AI extracts the 3 essential layers from each composition.</span></div></li>
+        <li><span class="step-n">4</span><div class="step-b"><b>Builds in Figma</b><span>Organizes the covers by studio, in the four formats.</span></div></li>
+        <li><span class="step-n">5</span><div class="step-b"><b>Publishes</b><span>Uploads everything to the backoffice, no manual upload.</span></div></li>
+      </ol>
+    </div>
+    <div class="pipe-tools">
+      <span class="chip"><b>Claude Code</b><span>· orchestration</span></span>
+      <span class="chip"><b>Magnific</b><span>· image generation</span></span>
+      <span class="chip"><b>Figma</b><span>· assembly</span></span>
+      <span class="chip"><b>Backoffice</b><span>· publishing via API</span></span>
+    </div>
+  </section>
+
+  <section>
+    <h2>Result</h2>
+    <div class="stats">
+      <div class="stat"><b><span class="g">+3.000</span> covers</b><span>produced in three weeks</span></div>
+      <div class="stat"><b>4 → <span class="g">1</span></b><span>people on operations</span></div>
+      <div class="stat"><b><span class="g">4</span> formats</b><span>generated and published at once</span></div>
+    </div>
+    <p class="muted" style="margin-top:18px">The goal was to give that time back to the team, for creativity and strategy.</p>
+  </section>
+
+  <section>
+    <h2>Screens</h2>
+    <p class="muted">Cover assembly in Figma — interactive.</p>
+    <div class="demo">
+      <div class="demo-bar"><span class="dot"></span><span class="dot"></span><span class="dot"></span><span style="margin-left:4px">Thumbs · Figma</span></div>
+      <iframe src="https://embed.figma.com/design/eudG4iSG0Fze2yohYHyMCP/Thumbs?node-id=1-224&amp;embed-host=share" style="aspect-ratio:16/9" allowfullscreen loading="lazy" title="Thumbs — cover assembly in Figma"></iframe>
+    </div>
+  </section>
+
+  <section>
+    <h2>Other projects</h2>
+    <div class="ob"><a class="big" href="../hub-promocoes/"><span class="th"><img src="../../../cases/hub-promocoes/assets/hero.webp" alt="Cover of the Promotions Hub case study" loading="lazy"></span><span class="bd"><span class="k">Next case</span><b>Promotions Hub</b><span class="tg">Betting · apps, UI, and design system</span><p>I designed the promotions showcase, the CMS used to manage the cards, and the data dashboard.</p><span class="cta">View case <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span></span></a><a class="sm" href="../feedback-org/"><span class="th"><img src="../../../cases/feedback-org/assets/feedback-hero.webp" alt="Cover of the Feedback ORG case study" loading="lazy"></span><span><b>Feedback ORG</b><p>Organizational climate survey</p></span><span class="ar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span></a><a class="sm" href="../sao-joao-2k25/"><span class="th"><img src="../../../cases/sao-joao-2k25/assets/app-sao-joao-2k25-telas-mapa-home-programacao.webp" alt="Cover of the São João 2K25 App case study" loading="lazy"></span><span><b>São João 2K25 App</b><p>Event app — schedule and map</p></span><span class="ar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span></a></div>
+  </section>
+
+</main>
+
+<footer><div class="wrap">
+  Portfolio of <a href="https://www.linkedin.com/in/clleytonbraga/" target="_blank" rel="noopener">Cleyton Braga</a> | 2026
+</div></footer>
+</body>
+</html>

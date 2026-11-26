@@ -1,13 +1,222 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://cleytonbraga.com/</loc></url>
-  <url><loc>https://cleytonbraga.com/sobre/</loc></url>
-  <url><loc>https://cleytonbraga.com/cases/cases-de-sucesso/</loc></url>
-  <url><loc>https://cleytonbraga.com/cases/automacao-ia/</loc></url>
-  <url><loc>https://cleytonbraga.com/cases/hub-promocoes/</loc></url>
-  <url><loc>https://cleytonbraga.com/cases/hub2/</loc></url>
-  <url><loc>https://cleytonbraga.com/cases/feedback-org/</loc></url>
-  <url><loc>https://cleytonbraga.com/cases/sao-joao-2k25/</loc></url>
-  <url><loc>https://cleytonbraga.com/cases/sao-braz/</loc></url>
-  <url><loc>https://cleytonbraga.com/cases/game-design/</loc></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url><loc>https://cleytonbraga.com/</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://cleytonbraga.com/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cleytonbraga.com/en/"/>
+    <image:image><image:loc>https://cleytonbraga.com/assets/cleyton.webp</image:loc></image:image>
+    <image:image><image:loc>https://cleytonbraga.com/assets/og-cover.jpg</image:loc></image:image>
+  </url>
+  <url><loc>https://cleytonbraga.com/en/</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://cleytonbraga.com/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cleytonbraga.com/en/"/>
+    <image:image><image:loc>https://cleytonbraga.com/assets/cleyton.webp</image:loc></image:image>
+    <image:image><image:loc>https://cleytonbraga.com/assets/og-cover.jpg</image:loc></image:image>
+  </url>
+  <url><loc>https://cleytonbraga.com/sobre/</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://cleytonbraga.com/sobre/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cleytonbraga.com/en/sobre/"/>
+    <image:image><image:loc>https://cleytonbraga.com/assets/cleyton.jpg</image:loc></image:image>
+    <image:image><image:loc>https://cleytonbraga.com/assets/og-cover.jpg</image:loc></image:image>
+  </url>
+  <url><loc>https://cleytonbraga.com/en/sobre/</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://cleytonbraga.com/sobre/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cleytonbraga.com/en/sobre/"/>
+    <image:image><image:loc>https://cleytonbraga.com/assets/cleyton.jpg</image:loc></image:image>
+    <image:image><image:loc>https://cleytonbraga.com/assets/og-cover.jpg</image:loc></image:image>
+  </url>
+  <url><loc>https://cleytonbraga.com/cases/automacao-ia/</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://cleytonbraga.com/cases/automacao-ia/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cleytonbraga.com/en/cases/automacao-ia/"/>
+    <image:image><image:loc>https://cleytonbraga.com/cases/automacao-ia/assets/layer1.webp</image:loc></image:image>
+    <image:image><image:loc>https://cleytonbraga.com/cases/automacao-ia/assets/layer2.webp</image:loc></image:image>
+    <image:image><image:loc>https://cleytonbraga.com/cases/automacao-ia/assets/layer3.webp</image:loc></image:image>
+    <image:image><image:loc>https://cleytonbraga.com/cases/automacao-ia/assets/thumb-final.webp</image:loc></image:image>
+    <image:image><image:loc>https://cleytonbraga.com/cases/hub-promocoes/assets/hero.webp</image:loc></image:image>
+    <image:image><image:loc>https://cleytonbraga.com/cases/feedback-org/assets/feedback-hero.webp</image:loc></image:image>
+    <image:image><image:loc>https://cleytonbraga.com/cases/sao-joao-2k25/assets/app-sao-joao-2k25-telas-mapa-home-programacao.webp</image:loc></image:image>
+    <image:image><image:loc>https://cleytonbraga.com/cases/automacao-ia/assets/og.jpg</image:loc></image:image>
+  </url>
+  <url><loc>https://cleytonbraga.com/en/cases/automacao-ia/</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://cleytonbraga.com/cases/automacao-ia/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cleytonbraga.com/en/cases/automacao-ia/"/>
+    <image:image><image:loc>https://cleytonbraga.com/cases/automacao-ia/assets/layer1.webp</image:loc></image:image>
+    <image:image><image:loc>https://cleytonbraga.com/cases/automacao-ia/assets/layer2.webp</image:loc></image:image>
+    <image:image><image:loc>https://cleytonbraga.com/cases/automacao-ia/assets/layer3.webp</image:loc></image:image>
+    <image:image><image:loc>https://cleytonbraga.com/cases/automacao-ia/assets/thumb-final.webp</image:loc></image:image>
+    <image:image><image:loc>https://cleytonbraga.com/cases/hub-promocoes/assets/hero.webp</image:loc></image:image>
+    <image:image><image:loc>https://cleytonbraga.com/cases/feedback-org/assets/feedback-hero.webp</image:loc></image:image>
+    <image:image><image:loc>https://cleytonbraga.com/cases/sao-joao-2k25/assets/app-sao-joao-2k25-telas-mapa-home-programacao.webp</image:loc></image:image>
+    <image:image><image:loc>https://cleytonbraga.com/cases/automacao-ia/assets/og.jpg</image:loc></image:image>
+  </url>
+  <url><loc>https://cleytonbraga.com/cases/hub-promocoes/</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://cleytonbraga.com/cases/hub-promocoes/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cleytonbraga.com/en/cases/hub-promocoes/"/>
+    <image:image><image:loc>https://cleytonbraga.com/cases/hub-promocoes/assets/painel.webp</image:loc></image:image>
+    <image:image><image:loc>https://cleytonbraga.com/cases/hub-promocoes/assets/cms.webp</image:loc></image:image>
+    <image:image><image:loc>https://cleytonbraga.com/cases/hub-promocoes/assets/editor.webp</image:loc></image:image>
+    <image:image><image:loc>https://cleytonbraga.com/cases/automacao-ia/assets/hero.webp</image:loc></image:image>
+    <image:image><image:loc>https://cleytonbraga.com/cases/sao-joao-2k25/assets/app-sao-joao-2k25-telas-mapa-home-programacao.webp</image:loc></image:image>
+    <image:image><image:loc>https://cleytonbraga.com/cases/feedback-org/assets/feedback-hero.webp</image:loc></image:image>
+    <image:image><image:loc>https://cleytonbraga.com/cases/hub-promocoes/assets/og.jpg</image:loc></image:image>
+  </url>
+  <url><loc>https://cleytonbraga.com/en/cases/hub-promocoes/</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://cleytonbraga.com/cases/hub-promocoes/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cleytonbraga.com/en/cases/hub-promocoes/"/>
+    <image:image><image:loc>https://cleytonbraga.com/cases/hub-promocoes/assets/painel.webp</image:loc></image:image>
+    <image:image><image:loc>https://cleytonbraga.com/cases/hub-promocoes/assets/cms.webp</image:loc></image:image>
+    <image:image><image:loc>https://cleytonbraga.com/cases/hub-promocoes/assets/editor.webp</image:loc></image:image>
+    <image:image><image:loc>https://cleytonbraga.com/cases/automacao-ia/assets/hero.webp</image:loc></image:image>
+    <image:image><image:loc>https://cleytonbraga.com/cases/sao-joao-2k25/assets/app-sao-joao-2k25-telas-mapa-home-programacao.webp</image:loc></image:image>
+    <image:image><image:loc>https://cleytonbraga.com/cases/feedback-org/assets/feedback-hero.webp</image:loc></image:image>
+    <image:image><image:loc>https://cleytonbraga.com/cases/hub-promocoes/assets/og.jpg</image:loc></image:image>
+  </url>
+  <url><loc>https://cleytonbraga.com/cases/hub2/</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://cleytonbraga.com/cases/hub2/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cleytonbraga.com/en/cases/hub2/"/>
+    <image:image><image:loc>https://cleytonbraga.com/cases/hub2/assets/os.webp</image:loc></image:image>
+    <image:image><image:loc>https://cleytonbraga.com/cases/hub2/assets/dashboard.webp</image:loc></image:image>
+    <image:image><image:loc>https://cleytonbraga.com/cases/hub2/assets/clientes-lista.webp</image:loc></image:image>
+    <image:image><image:loc>https://cleytonbraga.com/cases/hub2/assets/solicitacoes.webp</image:loc></image:image>
+    <image:image><image:loc>https://cleytonbraga.com/cases/hub2/assets/calendario.jpg</image:loc></image:image>
+    <image:image><image:loc>https://cleytonbraga.com/cases/hub2/assets/cliente-aprovacao-orcamento.jpg</image:loc></image:image>
+    <image:image><image:loc>https://cleytonbraga.com/cases/hub2/assets/cliente-aprovacao-material.webp</image:loc></image:image>
+    <image:image><image:loc>https://cleytonbraga.com/cases/hub-promocoes/assets/hero.webp</image:loc></image:image>
+    <image:image><image:loc>https://cleytonbraga.com/cases/feedback-org/assets/feedback-hero.webp</image:loc></image:image>
+    <image:image><image:loc>https://cleytonbraga.com/cases/sao-joao-2k25/assets/hero-magnific.webp</image:loc></image:image>
+    <image:image><image:loc>https://cleytonbraga.com/cases/hub2/assets/og.jpg</image:loc></image:image>
+  </url>
+  <url><loc>https://cleytonbraga.com/en/cases/hub2/</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://cleytonbraga.com/cases/hub2/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cleytonbraga.com/en/cases/hub2/"/>
+    <image:image><image:loc>https://cleytonbraga.com/cases/hub2/assets/os.webp</image:loc></image:image>
+    <image:image><image:loc>https://cleytonbraga.com/cases/hub2/assets/dashboard.webp</image:loc></image:image>
+    <image:image><image:loc>https://cleytonbraga.com/cases/hub2/assets/clientes-lista.webp</image:loc></image:image>
+    <image:image><image:loc>https://cleytonbraga.com/cases/hub2/assets/solicitacoes.webp</image:loc></image:image>
+    <image:image><image:loc>https://cleytonbraga.com/cases/hub2/assets/calendario.jpg</image:loc></image:image>
+    <image:image><image:loc>https://cleytonbraga.com/cases/hub2/assets/cliente-aprovacao-orcamento.jpg</image:loc></image:image>
+    <image:image><image:loc>https://cleytonbraga.com/cases/hub2/assets/cliente-aprovacao-material.webp</image:loc></image:image>
+    <image:image><image:loc>https://cleytonbraga.com/cases/hub-promocoes/assets/hero.webp</image:loc></image:image>
+    <image:image><image:loc>https://cleytonbraga.com/cases/feedback-org/assets/feedback-hero.webp</image:loc></image:image>
+    <image:image><image:loc>https://cleytonbraga.com/cases/sao-joao-2k25/assets/hero-magnific.webp</image:loc></image:image>
+    <image:image><image:loc>https://cleytonbraga.com/cases/hub2/assets/og.jpg</image:loc></image:image>
+  </url>
+  <url><loc>https://cleytonbraga.com/cases/feedback-org/</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://cleytonbraga.com/cases/feedback-org/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cleytonbraga.com/en/cases/feedback-org/"/>
+    <image:image><image:loc>https://cleytonbraga.com/cases/feedback-org/assets/org-filtro.webp</image:loc></image:image>
+    <image:image><image:loc>https://cleytonbraga.com/cases/feedback-org/assets/fborg-dashboard.webp</image:loc></image:image>
+    <image:image><image:loc>https://cleytonbraga.com/cases/feedback-org/assets/fborg-relatorio.webp</image:loc></image:image>
+    <image:image><image:loc>https://cleytonbraga.com/cases/feedback-org/assets/fborg-modal-colaborador.webp</image:loc></image:image>
+    <image:image><image:loc>https://cleytonbraga.com/cases/hub-promocoes/assets/hero.webp</image:loc></image:image>
+    <image:image><image:loc>https://cleytonbraga.com/cases/hub2/assets/dashboard.webp</image:loc></image:image>
+    <image:image><image:loc>https://cleytonbraga.com/cases/sao-joao-2k25/assets/hero-magnific.webp</image:loc></image:image>
+    <image:image><image:loc>https://cleytonbraga.com/cases/feedback-org/assets/og.jpg</image:loc></image:image>
+  </url>
+  <url><loc>https://cleytonbraga.com/en/cases/feedback-org/</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://cleytonbraga.com/cases/feedback-org/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cleytonbraga.com/en/cases/feedback-org/"/>
+    <image:image><image:loc>https://cleytonbraga.com/cases/feedback-org/assets/org-filtro.webp</image:loc></image:image>
+    <image:image><image:loc>https://cleytonbraga.com/cases/feedback-org/assets/fborg-dashboard.webp</image:loc></image:image>
+    <image:image><image:loc>https://cleytonbraga.com/cases/feedback-org/assets/fborg-relatorio.webp</image:loc></image:image>
+    <image:image><image:loc>https://cleytonbraga.com/cases/feedback-org/assets/fborg-modal-colaborador.webp</image:loc></image:image>
+    <image:image><image:loc>https://cleytonbraga.com/cases/hub-promocoes/assets/hero.webp</image:loc></image:image>
+    <image:image><image:loc>https://cleytonbraga.com/cases/hub2/assets/dashboard.webp</image:loc></image:image>
+    <image:image><image:loc>https://cleytonbraga.com/cases/sao-joao-2k25/assets/hero-magnific.webp</image:loc></image:image>
+    <image:image><image:loc>https://cleytonbraga.com/cases/feedback-org/assets/og.jpg</image:loc></image:image>
+  </url>
+  <url><loc>https://cleytonbraga.com/cases/sao-joao-2k25/</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://cleytonbraga.com/cases/sao-joao-2k25/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cleytonbraga.com/en/cases/sao-joao-2k25/"/>
+    <image:image><image:loc>https://cleytonbraga.com/cases/sao-joao-2k25/assets/app-sao-joao-2k25-telas-mapa-home-programacao.webp</image:loc></image:image>
+    <image:image><image:loc>https://cleytonbraga.com/cases/sao-joao-2k25/assets/telas/app-sao-joao-2k25-home.webp</image:loc></image:image>
+    <image:image><image:loc>https://cleytonbraga.com/cases/sao-joao-2k25/assets/telas/app-sao-joao-2k25-programacao.webp</image:loc></image:image>
+    <image:image><image:loc>https://cleytonbraga.com/cases/sao-joao-2k25/assets/telas/app-sao-joao-2k25-atracao.webp</image:loc></image:image>
+    <image:image><image:loc>https://cleytonbraga.com/cases/sao-joao-2k25/assets/telas/app-sao-joao-2k25-mapa.webp</image:loc></image:image>
+    <image:image><image:loc>https://cleytonbraga.com/cases/sao-joao-2k25/assets/telas/app-sao-joao-2k25-missoes.webp</image:loc></image:image>
+    <image:image><image:loc>https://cleytonbraga.com/cases/sao-joao-2k25/assets/telas/app-sao-joao-2k25-noticia.webp</image:loc></image:image>
+    <image:image><image:loc>https://cleytonbraga.com/cases/sao-joao-2k25/assets/telas/app-sao-joao-2k25-patrocinador.webp</image:loc></image:image>
+    <image:image><image:loc>https://cleytonbraga.com/cases/hub-promocoes/assets/hero.webp</image:loc></image:image>
+    <image:image><image:loc>https://cleytonbraga.com/cases/feedback-org/assets/feedback-hero.webp</image:loc></image:image>
+    <image:image><image:loc>https://cleytonbraga.com/cases/hub2/assets/dashboard.webp</image:loc></image:image>
+    <image:image><image:loc>https://cleytonbraga.com/cases/sao-joao-2k25/assets/og.jpg</image:loc></image:image>
+  </url>
+  <url><loc>https://cleytonbraga.com/en/cases/sao-joao-2k25/</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://cleytonbraga.com/cases/sao-joao-2k25/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cleytonbraga.com/en/cases/sao-joao-2k25/"/>
+    <image:image><image:loc>https://cleytonbraga.com/cases/sao-joao-2k25/assets/app-sao-joao-2k25-telas-mapa-home-programacao.webp</image:loc></image:image>
+    <image:image><image:loc>https://cleytonbraga.com/cases/sao-joao-2k25/assets/telas/app-sao-joao-2k25-home.webp</image:loc></image:image>
+    <image:image><image:loc>https://cleytonbraga.com/cases/sao-joao-2k25/assets/telas/app-sao-joao-2k25-programacao.webp</image:loc></image:image>
+    <image:image><image:loc>https://cleytonbraga.com/cases/sao-joao-2k25/assets/telas/app-sao-joao-2k25-atracao.webp</image:loc></image:image>
+    <image:image><image:loc>https://cleytonbraga.com/cases/sao-joao-2k25/assets/telas/app-sao-joao-2k25-mapa.webp</image:loc></image:image>
+    <image:image><image:loc>https://cleytonbraga.com/cases/sao-joao-2k25/assets/telas/app-sao-joao-2k25-missoes.webp</image:loc></image:image>
+    <image:image><image:loc>https://cleytonbraga.com/cases/sao-joao-2k25/assets/telas/app-sao-joao-2k25-noticia.webp</image:loc></image:image>
+    <image:image><image:loc>https://cleytonbraga.com/cases/sao-joao-2k25/assets/telas/app-sao-joao-2k25-patrocinador.webp</image:loc></image:image>
+    <image:image><image:loc>https://cleytonbraga.com/cases/hub-promocoes/assets/hero.webp</image:loc></image:image>
+    <image:image><image:loc>https://cleytonbraga.com/cases/feedback-org/assets/feedback-hero.webp</image:loc></image:image>
+    <image:image><image:loc>https://cleytonbraga.com/cases/hub2/assets/dashboard.webp</image:loc></image:image>
+    <image:image><image:loc>https://cleytonbraga.com/cases/sao-joao-2k25/assets/og.jpg</image:loc></image:image>
+  </url>
+  <url><loc>https://cleytonbraga.com/cases/game-design/</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://cleytonbraga.com/cases/game-design/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cleytonbraga.com/en/cases/game-design/"/>
+    <image:image><image:loc>https://cleytonbraga.com/cases/game-design/assets/og.jpg</image:loc></image:image>
+    <image:image><image:loc>https://cleytonbraga.com/cases/game-design/assets/memoria.webp</image:loc></image:image>
+    <image:image><image:loc>https://cleytonbraga.com/cases/game-design/assets/memoria-mobile.webp</image:loc></image:image>
+    <image:image><image:loc>https://cleytonbraga.com/cases/game-design/assets/doggo.webp</image:loc></image:image>
+    <image:image><image:loc>https://cleytonbraga.com/cases/game-design/assets/doggo-mobile.webp</image:loc></image:image>
+    <image:image><image:loc>https://cleytonbraga.com/cases/game-design/assets/maizena.webp</image:loc></image:image>
+    <image:image><image:loc>https://cleytonbraga.com/cases/game-design/assets/maizena-mobile.webp</image:loc></image:image>
+    <image:image><image:loc>https://cleytonbraga.com/cases/game-design/assets/forro-hero.webp</image:loc></image:image>
+    <image:image><image:loc>https://cleytonbraga.com/cases/game-design/assets/forro-hero-mobile.webp</image:loc></image:image>
+    <image:image><image:loc>https://cleytonbraga.com/cases/game-design/assets/pegue-pippos.webp</image:loc></image:image>
+    <image:image><image:loc>https://cleytonbraga.com/cases/game-design/assets/pegue-pippos-mobile.webp</image:loc></image:image>
+    <image:image><image:loc>https://cleytonbraga.com/cases/game-design/assets/redbull.webp</image:loc></image:image>
+    <image:image><image:loc>https://cleytonbraga.com/cases/game-design/assets/redbull-mobile.webp</image:loc></image:image>
+    <image:image><image:loc>https://cleytonbraga.com/cases/game-design/assets/pravaler-00.webp</image:loc></image:image>
+    <image:image><image:loc>https://cleytonbraga.com/cases/game-design/assets/h2oh-01.webp</image:loc></image:image>
+    <image:image><image:loc>https://cleytonbraga.com/cases/game-design/assets/defensores-01.webp</image:loc></image:image>
+  </url>
+  <url><loc>https://cleytonbraga.com/en/cases/game-design/</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://cleytonbraga.com/cases/game-design/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cleytonbraga.com/en/cases/game-design/"/>
+    <image:image><image:loc>https://cleytonbraga.com/cases/game-design/assets/og.jpg</image:loc></image:image>
+    <image:image><image:loc>https://cleytonbraga.com/cases/game-design/assets/memoria.webp</image:loc></image:image>
+    <image:image><image:loc>https://cleytonbraga.com/cases/game-design/assets/memoria-mobile.webp</image:loc></image:image>
+    <image:image><image:loc>https://cleytonbraga.com/cases/game-design/assets/doggo.webp</image:loc></image:image>
+    <image:image><image:loc>https://cleytonbraga.com/cases/game-design/assets/doggo-mobile.webp</image:loc></image:image>
+    <image:image><image:loc>https://cleytonbraga.com/cases/game-design/assets/maizena.webp</image:loc></image:image>
+    <image:image><image:loc>https://cleytonbraga.com/cases/game-design/assets/maizena-mobile.webp</image:loc></image:image>
+    <image:image><image:loc>https://cleytonbraga.com/cases/game-design/assets/forro-hero.webp</image:loc></image:image>
+    <image:image><image:loc>https://cleytonbraga.com/cases/game-design/assets/forro-hero-mobile.webp</image:loc></image:image>
+    <image:image><image:loc>https://cleytonbraga.com/cases/game-design/assets/pegue-pippos.webp</image:loc></image:image>
+    <image:image><image:loc>https://cleytonbraga.com/cases/game-design/assets/pegue-pippos-mobile.webp</image:loc></image:image>
+    <image:image><image:loc>https://cleytonbraga.com/cases/game-design/assets/redbull.webp</image:loc></image:image>
+    <image:image><image:loc>https://cleytonbraga.com/cases/game-design/assets/redbull-mobile.webp</image:loc></image:image>
+    <image:image><image:loc>https://cleytonbraga.com/cases/game-design/assets/pravaler-00.webp</image:loc></image:image>
+    <image:image><image:loc>https://cleytonbraga.com/cases/game-design/assets/h2oh-01.webp</image:loc></image:image>
+    <image:image><image:loc>https://cleytonbraga.com/cases/game-design/assets/defensores-01.webp</image:loc></image:image>
+  </url>
+  <url><loc>https://cleytonbraga.com/cases/forro-hero/</loc>
+    <image:image><image:loc>https://cleytonbraga.com/cases/forro-hero/assets/card-facil.webp</image:loc></image:image>
+    <image:image><image:loc>https://cleytonbraga.com/cases/forro-hero/assets/card-dificil.webp</image:loc></image:image>
+    <image:image><image:loc>https://cleytonbraga.com/cases/forro-hero/assets/btn1.webp</image:loc></image:image>
+    <image:image><image:loc>https://cleytonbraga.com/cases/forro-hero/assets/btn2.webp</image:loc></image:image>
+    <image:image><image:loc>https://cleytonbraga.com/cases/forro-hero/assets/btn3.webp</image:loc></image:image>
+    <image:image><image:loc>https://cleytonbraga.com/cases/forro-hero/assets/btn4.webp</image:loc></image:image>
+    <image:image><image:loc>https://cleytonbraga.com/cases/forro-hero/assets/note1.webp</image:loc></image:image>
+    <image:image><image:loc>https://cleytonbraga.com/cases/forro-hero/assets/tag2.webp</image:loc></image:image>
+    <image:image><image:loc>https://cleytonbraga.com/cases/forro-hero/assets/tag3.webp</image:loc></image:image>
+    <image:image><image:loc>https://cleytonbraga.com/cases/forro-hero/assets/tag1.webp</image:loc></image:image>
+    <image:image><image:loc>https://cleytonbraga.com/cases/forro-hero/assets/og.jpg</image:loc></image:image>
+  </url>
+  <url><loc>https://cleytonbraga.com/cases/redbull-asas/</loc>
+    <image:image><image:loc>https://cleytonbraga.com/cases/redbull-asas/assets/logo.webp</image:loc></image:image>
+    <image:image><image:loc>https://cleytonbraga.com/cases/redbull-asas/assets/subtitle.webp</image:loc></image:image>
+    <image:image><image:loc>https://cleytonbraga.com/cases/redbull-asas/assets/bt-jogar.webp</image:loc></image:image>
+    <image:image><image:loc>https://cleytonbraga.com/cases/redbull-asas/assets/txtbar.webp</image:loc></image:image>
+    <image:image><image:loc>https://cleytonbraga.com/cases/redbull-asas/assets/bt-again.webp</image:loc></image:image>
+    <image:image><image:loc>https://cleytonbraga.com/cases/redbull-asas/assets/og.jpg</image:loc></image:image>
+  </url>
 </urlset>

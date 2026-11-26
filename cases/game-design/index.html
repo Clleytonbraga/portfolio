@@ -11,20 +11,23 @@
 <meta property="og:title" content="Gamificação | Cleyton Braga">
 <meta property="og:description" content="Jogos e ativações de marca com mecânica de jogo: Desafio da Memória (demo jogável), Pippo's, Maizena, Caixa, Red Bull e mais.">
 <meta property="og:url" content="https://cleytonbraga.com/cases/game-design/">
-<meta property="og:image" content="https://cleytonbraga.com/assets/og-cover.jpg">
+<meta property="og:image" content="https://cleytonbraga.com/cases/game-design/assets/og.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Cleyton Braga — UX/UI & Product Designer">
+<meta property="og:image:alt" content="Gamificação · case de Cleyton Braga">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Gamificação | Cleyton Braga">
 <meta name="twitter:description" content="Jogos e ativações de marca com mecânica de jogo: Desafio da Memória (demo jogável), Pippo's, Maizena, Caixa, Red Bull e mais.">
-<meta name="twitter:image" content="https://cleytonbraga.com/assets/og-cover.jpg">
+<meta name="twitter:image" content="https://cleytonbraga.com/cases/game-design/assets/og.jpg">
 <link rel="canonical" href="https://cleytonbraga.com/cases/game-design/">
+<link rel="alternate" hreflang="pt-BR" href="https://cleytonbraga.com/cases/game-design/">
+<link rel="alternate" hreflang="en" href="https://cleytonbraga.com/en/cases/game-design/">
+<link rel="alternate" hreflang="x-default" href="https://cleytonbraga.com/cases/game-design/">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 
-<link rel="stylesheet" href="../../styles.css?v=68">
+<link rel="stylesheet" href="../../styles.css?v=70">
 <style>:root{ --accent:#eea25c; --accent-2:#e4863a; --accent-ink:#1b1206; --ok:#49d06a; }
 
 .vh{ position:absolute!important; width:1px; height:1px; margin:-1px; padding:0; border:0; clip:rect(0 0 0 0); clip-path:inset(50%); overflow:hidden; white-space:nowrap; }
@@ -85,7 +88,7 @@
 .pop--more{ padding-top:28px; padding-bottom:52px; }
 .pop--more .pop-row{ grid-auto-flow:row; grid-template-columns:repeat(4,1fr); grid-auto-columns:auto; overflow:visible; }
 .pcard{ display:flex; flex-direction:column; gap:12px; padding:0; border:none; background:transparent; text-align:left; cursor:pointer; color:var(--fg); }
-.pcard-art{ position:relative; aspect-ratio:258/172; border-radius:14px; overflow:hidden; border:1px solid var(--line); background-size:cover; background-position:center; background-image:var(--img); transition:border-color .18s, box-shadow .18s, transform .18s; }
+.pcard-art{ position:relative; aspect-ratio:258/172; border-radius:14px; overflow:hidden; border:1px solid var(--line); transition:border-color .18s, box-shadow .18s, transform .18s; }
 .pcard-art--ph{ background:
   radial-gradient(120% 120% at 70% 20%, rgba(238,162,92,.12), transparent 60%),
   repeating-linear-gradient(45deg,#15171c,#15171c 10px,#121318 10px,#121318 20px); }
@@ -95,9 +98,12 @@
 .pcard-t{ font-size:14.5px; font-weight:600; line-height:1.25; }
 .pcard-sub{ font-size:12.5px; font-weight:500; color:var(--muted); line-height:1.2; }
 /* card de projeto com arte vertical (telas 9:16): ancora no topo p/ mostrar personagens/logo */
-.pcard--portrait .pcard-art{ background-position:center top; }
+/* arte do card é <img> (indexável); o mobile troca p/ a versão 3:4 via <source> */
+.pcard-pic, .pcard-pic img{ position:absolute; inset:0; width:100%; height:100%; }
+.pcard-pic img{ object-fit:cover; }
+.pcard--portrait .pcard-pic img{ object-position:center top; }
 /* card de logo: exibe a arte inteira (sem corte) sobre a cor da marca */
-.pcard--contain .pcard-art{ background-size:contain; background-repeat:no-repeat; background-position:center; }
+.pcard--contain .pcard-pic img{ object-fit:contain; }
 /* timer discreto que esgota na base da thumb ativa */
 .pcard-bar{ position:absolute; left:0; right:0; bottom:0; height:4px; background:rgba(0,0,0,.5); opacity:0; transition:opacity .2s; }
 .pcard.active .pcard-bar{ opacity:1; }
@@ -172,7 +178,7 @@ body.sheet-lock{ overflow:hidden; }
   .pop-head{ margin-bottom:0; }
   .pop-nav{ display:none; }
   .pop-row, .pop--more .pop-row{ grid-auto-flow:row; grid-template-columns:repeat(3,1fr); grid-auto-columns:auto; gap:16px 10px; overflow:visible; padding:0; }
-  .pcard-art{ aspect-ratio:3/4; background-image:var(--imgm, var(--img)); }
+  .pcard-art{ aspect-ratio:3/4; }
   .pcard-bar{ display:none; }
   .pcard.active .pcard-art{ border-color:var(--line); box-shadow:none; }
   .pcard-t{ font-size:12.5px; }
@@ -207,7 +213,12 @@ body.ov-lock{ overflow:hidden; }
         "@id": "https://cleytonbraga.com/#cleyton"
       },
       "inLanguage": "pt-BR",
-      "image": "https://cleytonbraga.com/assets/og-cover.jpg"
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://cleytonbraga.com/cases/game-design/assets/og.jpg",
+        "width": 1200,
+        "height": 630
+      }
     },
     {
       "@type": "BreadcrumbList",
@@ -244,7 +255,7 @@ body.ov-lock{ overflow:hidden; }
     <span class="role">UX/UI &amp; Product Designer</span>
   </span>
   <nav>
-    <button class="btn-lang" type="button" aria-label="Translate to English" title="English (em breve)">EN</button>
+    <a class="btn-lang" href="../../en/cases/game-design/" hreflang="en" lang="en" aria-label="View in English" title="View in English">EN</a>
     <a class="btn-cv" href="../../assets/curriculo.pdf" download="Cleyton_Braga_CV_2026.pdf">Baixar currículo ↓</a>
   </nav>
 </div></header>
@@ -341,7 +352,7 @@ body.ov-lock{ overflow:hidden; }
       img:'assets/h2oh-01.webp', thumb:'assets/h2oh-thumb.webp', bg:'#6dcd4f', contain:true, demo:null, proj:true, portrait:true,
       shots:['assets/h2oh-01.webp','assets/h2oh-02.webp','assets/h2oh-03.webp','assets/h2oh-05.webp','assets/h2oh-06.webp','assets/h2oh-07.webp','assets/h2oh-08.webp','assets/h2oh-09.webp'] },
     { key:'defensores', title:'Defensores da Natureza', brand:'Sesc', tag:'Sesc · Eco · 3 fases',
-      desc:'Jogo desenvolvido para o Sesc em parceria com a Dilis: três fases para conscientizar crianças de 7 a 13 anos sobre a importância de preservar o meio ambiente — a terceira e última fase inteiramente em VA. Meu papel foi desenvolver a UI do jogo e apresentar o fluxo de forma visual.',
+      desc:'Jogo desenvolvido para o Sesc em parceria com a Dilis: três fases para conscientizar crianças de 7 a 13 anos sobre a importância de preservar o meio ambiente — a terceira e última fase inteiramente em Virtualidade Aumentada (VA). Meu papel foi desenvolver a UI do jogo e apresentar o fluxo de forma visual.',
       img:'assets/defensores-01.webp', demo:null, proj:true,
       shots:['assets/defensores-02.webp','assets/defensores-03.webp','assets/defensores-04.webp','assets/defensores-05.webp'] }
   ];
@@ -390,6 +401,11 @@ body.ov-lock{ overflow:hidden; }
       (g.brand ? '<span class="pcard-sub">' + g.brand + '</span>' : '') + '</span>';
   }
 
+  function pic(src, msrc, alt) {
+    return '<picture class="pcard-pic">' + (msrc ? '<source media="(max-width:720px)" srcset="' + msrc + '">' : '') +
+      '<img src="' + src + '" alt="' + alt + '" loading="lazy" decoding="async"></picture>';
+  }
+
   // ---- Protótipos jogáveis (alimentam o hero)
   PROTOS.forEach(function (g, i) {
     var c = document.createElement('button');
@@ -398,7 +414,7 @@ body.ov-lock{ overflow:hidden; }
     c.innerHTML =
       '<span class="pcard-art' + (g.img ? '' : ' pcard-art--ph') + '"' +
         // thumb/mthumb (opcionais) trocam só a arte do card; o hero continua usando img
-        (g.img ? ' style="--img:url(' + (g.thumb || g.img) + ')' + ((g.mthumb || g.mimg) ? ';--imgm:url(' + (g.mthumb || g.mimg) + ')' : '') + '"' : '') + '>' +
+        '>' + (g.img ? pic(g.thumb || g.img, g.mthumb || g.mimg, g.title) : '') +
         '<span class="pcard-bar"><i class="pcard-fill"></i></span>' +
         (g.demo
           ? '<span class="pcard-play"><i class="pcard-play-btn">' + PLAY + '</i></span>'
@@ -415,7 +431,7 @@ body.ov-lock{ overflow:hidden; }
     c.className = 'pcard' + (g.portrait && !g.thumb ? ' pcard--portrait' : '') + (g.contain ? ' pcard--contain' : ''); c.type = 'button';
     c.innerHTML =
       '<span class="pcard-art' + (g.img ? '' : ' pcard-art--ph') + '"' +
-        (g.img ? ' style="background-image:url(' + (g.thumb || g.img) + ')' + (g.bg ? ';background-color:' + g.bg : '') + '"' : '') + '></span>' +
+        (g.bg ? ' style="background-color:' + g.bg + '"' : '') + '>' + (g.img ? pic(g.thumb || g.img, null, g.title) : '') + '</span>' +
       cardTxt(g);
     c.addEventListener('click', function () { openSheet(g); });
     projRow.appendChild(c);

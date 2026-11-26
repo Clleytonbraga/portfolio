@@ -76,8 +76,8 @@ a.role:hover, a.role:focus-visible { color: var(--fg); text-decoration: none; }
 body:not(.home) .topbar nav { gap: 8px; }
 body:not(.home) .topbar nav a { margin-left: 0; }
 /* alternador de idioma (bolinha EN) — por ora só UI */
-.btn-lang { width: 34px; height: 34px; display: inline-grid; place-items: center; color: var(--fg); background: transparent; border: 1px solid var(--line); border-radius: 50%; font: 600 13px/1 inherit; cursor: pointer; transition: border-color .15s, color .15s; }
-.btn-lang:hover { border-color: var(--accent); color: var(--accent); }
+.topbar .btn-lang { width: 34px; height: 34px; display: inline-grid; place-items: center; color: var(--fg); background: transparent; border: 1px solid var(--line); border-radius: 50%; font-weight: 600; font-size: 13px; line-height: 1; text-decoration: none; cursor: pointer; transition: border-color .15s, color .15s; }
+.topbar .btn-lang:hover { border-color: var(--accent); color: var(--accent); text-decoration: none; }
 
 /* hero do case */
 .hero { padding: 72px 0 40px; }
@@ -645,12 +645,13 @@ body.home .topbar .role { color: var(--muted); font-size: 13px; letter-spacing: 
   .col.fixed .col-more { position: relative; z-index: 1; max-height: none; margin: 0; }
 
   /* header mobile: nome à esquerda, Currículo à direita; LinkedIn oculto por ora */
-  .topbar nav a:not(.btn-cv) { display: none; }
+  .topbar nav a:not(.btn-cv):not(.btn-lang) { display: none; }
+  .topbar .name, .topbar .btn-cv { white-space: nowrap; }
+  body.home .topbar nav { gap: 8px; }
+  body.home .topbar nav a { margin-left: 0; }
 
   /* Dilis: galeria em tiles landscape (1 coluna) + footer centralizado */
   .gallery figure { aspect-ratio: 16 / 9; }
   footer { text-align: center; }
 }
 
-/* EN ocultado temporariamente (idioma em breve) — remover esta linha pra reexibir */
-.btn-lang{display:none !important}

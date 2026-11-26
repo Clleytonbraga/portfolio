@@ -1,0 +1,565 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Promotions Hub · Web product | Cleyton Braga</title>
+<meta name="description" content="CMS and dashboard for an internal hub: the CRM team creates, schedules and measures showcase cards without a deploy.">
+<!-- Open Graph / preview de compartilhamento -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Cleyton Braga">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="Promotions Hub · Web product | Cleyton Braga">
+<meta property="og:description" content="CMS and dashboard for an internal hub: the CRM team creates, schedules and measures showcase cards without a deploy.">
+<meta property="og:url" content="https://cleytonbraga.com/en/cases/hub-promocoes/">
+<meta property="og:image" content="https://cleytonbraga.com/cases/hub-promocoes/assets/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Promotions Hub · case study by Cleyton Braga">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Promotions Hub · Web product | Cleyton Braga">
+<meta name="twitter:description" content="CMS and dashboard for an internal hub: the CRM team creates, schedules and measures showcase cards without a deploy.">
+<meta name="twitter:image" content="https://cleytonbraga.com/cases/hub-promocoes/assets/og.jpg">
+<link rel="canonical" href="https://cleytonbraga.com/en/cases/hub-promocoes/">
+<link rel="alternate" hreflang="pt-BR" href="https://cleytonbraga.com/cases/hub-promocoes/">
+<link rel="alternate" hreflang="en" href="https://cleytonbraga.com/en/cases/hub-promocoes/">
+<link rel="alternate" hreflang="x-default" href="https://cleytonbraga.com/cases/hub-promocoes/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+
+<link rel="stylesheet" href="../../../styles.css?v=70">
+<style>:root{ --accent:#5fd49a; }
+
+/* ===== Estrutura espelhada do case 1 (automacao-ia) ===== */
+
+/* hero: tratamento padrão (véu + sombras) vem do styles.css compartilhado */
+
+/* RESUMO — 2 colunas (label verde + texto) */
+.resumo{ display:grid; grid-template-columns:200px 1fr; gap:40px; align-items:start;
+  padding:38px 0; }
+.resumo-label{ color:var(--accent); font-size:13px; font-weight:700; letter-spacing:.12em; }
+.resumo-label::after{ content:""; display:block; width:28px; height:3px; border-radius:2px;
+  background:var(--accent); margin-top:10px; }
+.resumo p{ margin:0; font-size:17px; line-height:1.6; }
+
+/* ANTES E DEPOIS */
+.cmp{ display:grid; grid-template-columns:1fr 1fr; gap:16px; margin-top:4px; }
+.cmp>div{ background:var(--panel); border:1px solid var(--line); border-radius:var(--r); padding:22px 24px; }
+.cmp .good{ border-color:color-mix(in srgb,var(--accent) 45%,var(--line));
+  background:color-mix(in srgb,var(--accent) 6%,var(--panel)); }
+.cmp h3{ margin:0 0 14px; font-size:18px; }
+.cmp .good h3{ color:var(--accent); }
+.cmp ul{ list-style:none; margin:0; padding:0; }
+.cmp li{ display:flex; gap:12px; padding:6px 0; color:var(--muted); font-size:15px; }
+.cmp li::before{ content:"—"; color:var(--muted); }
+.cmp .good li::before{ content:"✓"; color:var(--accent); }
+
+/* PROCESSO — visual à esquerda + passos numerados à direita (igual .pipe do case 1) */
+.pipe{ display:grid; grid-template-columns:420px 1fr; gap:48px; align-items:stretch; margin-top:4px; }
+.pipe-visual{ display:flex; flex-direction:column; justify-content:center; }
+.pipe-final{ border:1px solid var(--line); border-radius:18px; overflow:hidden; background:#0a0b0d; }
+.pipe-final img{ width:100%; height:auto; display:block; }
+.pipe-cap{ color:var(--muted); font-size:14px; margin-top:16px; text-align:center; max-width:339px; }
+.steps{ list-style:none; margin:0; padding:0; }
+.steps li{ display:flex; gap:16px; padding:18px 0; border-top:1px solid var(--line); }
+.steps li:first-child{ border-top:0; padding-top:0; }
+.step-n{ flex:0 0 34px; height:34px; border-radius:999px; display:grid; place-items:center;
+  font-weight:700; font-size:15px; color:var(--c,var(--accent));
+  border:1px solid color-mix(in srgb,var(--c,var(--accent)) 45%,transparent);
+  background:color-mix(in srgb,var(--c,var(--accent)) 14%,transparent); }
+.steps li:nth-child(1){ --c:#5fb0ff } .steps li:nth-child(2){ --c:#5fd49a }
+.steps li:nth-child(3){ --c:#8ee06b } .steps li:nth-child(4){ --c:#f2c14e }
+.steps li:nth-child(5){ --c:#f07ca8 }
+.step-b b{ display:block; font-size:16px; line-height:1.3; }
+.step-b span{ display:block; color:var(--muted); font-size:14px; margin-top:4px; }
+.pipe-tools{ display:flex; flex-wrap:wrap; gap:10px; margin-top:30px; }
+.chip{ display:inline-flex; align-items:center; gap:9px; border:1px solid var(--line);
+  border-radius:999px; padding:7px 14px; font-size:13px; }
+.chip::before{ content:""; width:7px; height:7px; border-radius:50%; background:var(--c,var(--accent)); }
+.chip:nth-child(1){ --c:#f2c14e } .chip:nth-child(2){ --c:#f07ca8 }
+.chip:nth-child(3){ --c:#b18cff } .chip:nth-child(4){ --c:#5fd49a }
+.chip span{ color:var(--muted); }
+
+/* RESULTADO */
+.stats{ display:grid; grid-template-columns:repeat(3,1fr); gap:16px; margin:4px 0; }
+.stat{ background:var(--panel); border:1px solid var(--line); border-radius:var(--r); padding:26px 24px; }
+.stat b{ display:block; font-weight:700; font-size:clamp(21px,2.1vw,29px); letter-spacing:-.02em; color:var(--fg); white-space:nowrap; }
+.stat b .g{ color:var(--accent); display:inline; font-size:inherit; }
+.stat span{ display:block; color:var(--muted); font-size:14px; margin-top:12px; line-height:1.45; }
+
+/* TELAS — capturas reais do produto */
+.shot{ margin:18px 0 0; }
+.shot img{ width:100%; height:auto; display:block; border:1px solid var(--line); border-radius:var(--r-soft); background:#0a0b0d; }
+.shot figcaption{ color:var(--muted); font-size:13.5px; margin-top:10px; }
+
+/* Outros projetos: 3 cards iguais, imagem larga (como no Figma), título branco */
+.grid{ grid-template-columns:repeat(3,1fr); }
+.grid .card .thumb{ aspect-ratio:37/13; }
+.grid .card h3{ color:var(--fg); }
+
+@media(max-width:860px){
+  .pipe{ grid-template-columns:1fr; gap:28px; }
+  .pipe-cap{ text-align:left; }
+}
+@media(max-width:720px){
+  .resumo{ grid-template-columns:1fr; gap:16px; }
+  .stats{ grid-template-columns:1fr; }
+  .cmp{ grid-template-columns:1fr; }
+  .grid{ grid-template-columns:1fr; }
+}
+
+/* ===== Kit de blocos ao vivo (card + mini-dashboard) — reveal/loading ao rolar ===== */
+.reveal{ opacity:0; transform:translateY(16px); transition:opacity .6s var(--ease), transform .6s var(--ease); }
+.reveal.in{ opacity:1; transform:none; }
+
+/* --- Card de promoção (saída do CMS) --- */
+.promo{ position:relative; width:100%; max-width:360px; aspect-ratio:349/260; border-radius:18px; overflow:hidden;
+  border:1px solid var(--line); background:
+   linear-gradient(180deg, rgba(10,11,13,.15) 0%, rgba(10,11,13,.04) 32%, rgba(10,11,13,.72) 70%, rgba(10,11,13,.96) 100%),
+   url(../../../cases/hub-promocoes/assets/bolao.webp) center/cover; }
+.promo-badge{ position:absolute; top:12px; right:12px; z-index:2; background:var(--accent); color:#0c0d10;
+  font-size:10.5px; font-weight:800; letter-spacing:.06em; padding:5px 9px; border-radius:999px; }
+.promo-body{ position:absolute; left:20px; right:20px; bottom:18px; z-index:2; }
+.promo-body b{ display:block; font-size:24px; line-height:1.05; letter-spacing:-.02em; }
+.promo-body p{ margin:8px 0 0; color:var(--muted); font-size:13px; max-width:22ch; }
+.promo-cta{ display:inline-block; margin-top:12px; color:var(--accent); font-weight:600; font-size:13.5px; }
+.promo .sk{ position:absolute; inset:0; z-index:3; background:linear-gradient(100deg,#13151a 30%,#1c1f26 50%,#13151a 70%);
+  background-size:200% 100%; animation:sk 1.1s linear infinite; }
+.promo.in .sk{ opacity:0; animation:none; transition:opacity .45s ease .1s; pointer-events:none; }
+@keyframes sk{ from{background-position:200% 0} to{background-position:-200% 0} }
+
+/* --- Mini-dashboard --- */
+.promodash{ border:1px solid var(--line); border-radius:var(--r-soft); background:var(--panel); padding:20px; margin-top:18px; }
+.dash-top{ display:flex; align-items:center; justify-content:space-between; gap:12px; margin-bottom:14px; }
+.dash-top .k{ font-size:11px; letter-spacing:.14em; text-transform:uppercase; color:var(--muted); }
+.dash-top .pill{ font-size:12px; color:var(--muted); border:1px solid var(--line); border-radius:999px; padding:5px 12px; white-space:nowrap; }
+.dstats{ display:grid; grid-template-columns:repeat(4,1fr); gap:12px; }
+.dstat{ border:1px solid var(--line); border-radius:var(--r); background:#0f1115; padding:15px 16px; }
+.dstat .lbl{ font-size:10.5px; letter-spacing:.1em; text-transform:uppercase; color:var(--muted); }
+.dstat .val{ font-size:clamp(20px,2.3vw,28px); font-weight:800; letter-spacing:-.02em; margin-top:8px; line-height:1; }
+.dstat .val small{ font-size:13px; font-weight:600; color:var(--accent); margin-left:7px; letter-spacing:0; }
+.dstat .sub{ color:var(--muted); font-size:11.5px; margin-top:7px; }
+.dash-row{ display:grid; grid-template-columns:1fr 1.25fr; gap:12px; margin-top:12px; }
+.blk{ border:1px solid var(--line); border-radius:var(--r); background:#0f1115; padding:16px 18px; }
+.blk h4{ margin:0 0 14px; font-size:13.5px; font-weight:600; }
+.donut-wrap{ display:flex; align-items:center; gap:18px; }
+.donut{ width:118px; height:118px; flex:none; transform:rotate(-90deg); }
+.donut circle{ fill:none; stroke-width:17; }
+.donut .trk{ stroke:color-mix(in srgb,var(--muted) 24%,transparent); }
+.donut .arc{ stroke:var(--accent); stroke-linecap:round; stroke-dasharray:var(--c); stroke-dashoffset:var(--c);
+  transition:stroke-dashoffset 1.1s var(--ease); }
+.promodash.in .donut .arc{ stroke-dashoffset:var(--off); }
+.leg{ display:grid; gap:10px; font-size:13px; }
+.leg i{ display:inline-block; width:9px; height:9px; border-radius:3px; margin-right:9px; vertical-align:middle; }
+.leg .mut{ color:var(--muted); }
+.ranks{ display:grid; gap:10px; }
+.rank{ display:grid; grid-template-columns:120px 1fr; gap:12px; align-items:center; font-size:12.5px; }
+.rank .tr{ height:9px; border-radius:999px; background:color-mix(in srgb,var(--accent) 16%,transparent); overflow:hidden; }
+.rank .fl{ display:block; height:100%; border-radius:999px; background:var(--accent); transform:scaleX(0); transform-origin:left;
+  transition:transform .9s var(--ease); }
+.promodash.in .rank .fl{ transform:scaleX(var(--p)); }
+.spark svg{ width:100%; height:120px; display:block; }
+.spark .area{ fill:color-mix(in srgb,var(--accent) 12%,transparent); opacity:0; transition:opacity .8s ease .5s; }
+.spark .ln{ fill:none; stroke:var(--accent); stroke-width:2.5; stroke-linecap:round; stroke-linejoin:round;
+  stroke-dasharray:1; stroke-dashoffset:1; transition:stroke-dashoffset 1.4s var(--ease); }
+.promodash.in .spark .area{ opacity:1; }
+.promodash.in .spark .ln{ stroke-dashoffset:0; }
+.spark .xax{ display:flex; justify-content:space-between; color:var(--muted); font-size:11px; margin-top:6px; }
+@media(max-width:720px){
+  .dstats{ grid-template-columns:repeat(2,1fr); }
+  .dash-row{ grid-template-columns:1fr; }
+  .rank{ grid-template-columns:104px 1fr; }
+}
+@media(prefers-reduced-motion:reduce){
+  .reveal,.reveal.in{ opacity:1; transform:none; transition:none; }
+  .donut .arc,.rank .fl,.spark .ln,.spark .area,.promo .sk{ transition:none; animation:none; }
+  .promodash.in .donut .arc{ stroke-dashoffset:var(--off); }
+  .promo.in .sk,.promo .sk{ display:none; }
+}
+
+/* ===== Lightbox / carrossel das telas ===== */
+.shot img{ cursor:zoom-in; }
+body.lb-lock{ overflow:hidden; }
+.lb{ position:fixed; inset:0; z-index:200; opacity:0; visibility:hidden; transition:opacity .25s ease, visibility .25s; }
+.lb.open{ opacity:1; visibility:visible; }
+.lb-backdrop{ position:absolute; inset:0; background:rgba(8,9,11,.93); backdrop-filter:blur(6px); -webkit-backdrop-filter:blur(6px); }
+.lb-dialog{ position:absolute; inset:0; display:grid; grid-template-rows:auto 1fr auto; }
+.lb-bar{ position:relative; z-index:2; display:flex; justify-content:space-between; align-items:center; gap:12px; padding:16px 20px; }
+.lb-count{ font-size:13px; color:var(--muted); letter-spacing:.04em; }
+.lb-close{ width:40px; height:40px; border-radius:999px; border:1px solid var(--line); background:color-mix(in srgb,var(--panel) 80%,transparent); color:var(--fg); font-size:20px; line-height:1; display:grid; place-items:center; cursor:pointer; }
+.lb-close:hover{ border-color:var(--accent); color:var(--accent); }
+.lb-stage{ position:relative; z-index:1; overflow:hidden; display:grid; place-items:center; padding:0 clamp(12px,5vw,80px); }
+.lb-img{ max-width:100%; max-height:74vh; border-radius:10px; border:1px solid var(--line); background:#0a0b0d;
+  user-select:none; -webkit-user-drag:none; touch-action:none; cursor:zoom-in;
+  transform:translate(0,0) scale(1); transition:transform .25s var(--ease); }
+.lb-img.zoomed{ cursor:grab; transition:none; }
+.lb-img.dragging{ cursor:grabbing; transition:none; }
+.lb-arrow{ position:absolute; top:50%; transform:translateY(-50%); z-index:3; width:48px; height:48px; border-radius:999px;
+  border:1px solid var(--line); background:color-mix(in srgb,var(--panel) 82%,transparent); color:var(--fg); font-size:22px; line-height:1;
+  display:grid; place-items:center; cursor:pointer; }
+.lb-arrow:hover{ border-color:var(--accent); color:var(--accent); }
+.lb-arrow[disabled]{ opacity:.3; pointer-events:none; }
+.lb-prev{ left:clamp(8px,2vw,24px); } .lb-next{ right:clamp(8px,2vw,24px); }
+.lb-cap{ position:relative; z-index:2; text-align:center; color:var(--muted); font-size:13.5px; padding:14px 20px 0; }
+.lb-thumbs{ position:relative; z-index:2; display:flex; gap:10px; justify-content:center; flex-wrap:nowrap; overflow-x:auto; padding:16px 16px 22px; }
+.lb-thumb{ flex:0 0 auto; width:116px; height:66px; object-fit:cover; border-radius:8px; opacity:.45; cursor:pointer;
+  border:2px solid transparent; transition:opacity .2s, border-color .2s; }
+.lb-thumb:hover{ opacity:.8; }
+.lb-thumb.active{ opacity:1; border-color:var(--accent); }
+@media(max-width:720px){ .lb-img{ max-height:62vh; } .lb-arrow{ width:40px; height:40px; } .lb-thumb{ width:92px; height:54px; } }
+@media(prefers-reduced-motion:reduce){ .lb,.lb-img{ transition:none; } }
+
+/* Outros projetos — modelo B: próximo case em destaque (revisão do canvas) */
+.ob{ margin-top:24px; display:grid; grid-template-columns:1fr 1fr; gap:18px; }
+.ob a{ color:var(--fg); text-decoration:none; border:1px solid var(--line); border-radius:24px; background:var(--panel); overflow:hidden; transition:border-color .15s, transform .15s; }
+.ob a:hover{ border-color:var(--accent); transform:translateY(-2px); }
+.ob .big{ grid-column:1/-1; display:grid; grid-template-columns:1.3fr 1fr; min-height:360px; }
+.ob .th{ display:block; position:relative; background:#000; min-height:100%; }
+.ob .th img{ position:absolute; inset:0; width:100%; height:100%; object-fit:cover; display:block; }
+.ob .bd{ display:flex; flex-direction:column; justify-content:center; gap:12px; padding:40px; }
+.ob .k{ font-size:12px; font-weight:700; letter-spacing:.12em; text-transform:uppercase; color:var(--accent); }
+.ob .big b{ font-size:36px; letter-spacing:-.02em; } .ob p{ margin:0; color:var(--muted); font-size:16px; line-height:1.5; }
+.ob .tg{ font-size:14px; color:var(--fg); opacity:.8; }
+.ob .cta{ margin-top:12px; align-self:flex-start; display:inline-flex; align-items:center; gap:10px; height:48px; padding:0 22px; border-radius:999px; background:var(--accent); color:#111; font-weight:700; font-size:15px; white-space:nowrap; }
+.ob .cta svg{ width:18px; height:18px; }
+.ob .sm{ display:grid; grid-template-columns:180px 1fr auto; align-items:center; gap:20px; padding-right:24px; min-height:120px; }
+.ob .sm b{ font-size:20px; } .ob .sm p{ font-size:14px; margin-top:4px; }
+.ob .ar{ color:var(--accent); } .ob .ar svg{ width:22px; height:22px; }
+@media(max-width:720px){ .ob{ grid-template-columns:1fr; } .ob .big{ grid-template-columns:1fr; } .ob .big .th{ aspect-ratio:16/9; min-height:0; } .ob .bd{ padding:24px; } .ob .big b{ font-size:28px; } .ob .sm{ grid-template-columns:110px 1fr auto; min-height:96px; } }
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "CreativeWork",
+      "name": "Promotions Hub",
+      "url": "https://cleytonbraga.com/en/cases/hub-promocoes/",
+      "creator": {
+        "@id": "https://cleytonbraga.com/#cleyton"
+      },
+      "inLanguage": "en",
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://cleytonbraga.com/cases/hub-promocoes/assets/og.jpg",
+        "width": 1200,
+        "height": 630
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://cleytonbraga.com/en/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Case studies",
+          "item": "https://cleytonbraga.com/en/cases/cases-de-sucesso/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Promotions Hub"
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+
+<header class="topbar"><div class="wrap">
+  <span class="brand">
+    <a class="name" href="../../">Cleyton Braga</a>
+    <span class="dash">|</span>
+    <span class="role">UX/UI &amp; Product Designer</span>
+  </span>
+  <nav>
+    <a class="btn-lang" href="../../../cases/hub-promocoes/" hreflang="pt-BR" lang="pt-BR" aria-label="Ver em português" title="Ver em português">PT</a>
+    <a class="btn-cv" href="../../../assets/curriculo-en.pdf" download="Cleyton_Braga_CV_2026_EN.pdf">Download résumé ↓</a>
+  </nav>
+</div></header>
+<nav class="crumbs" aria-label="You are in"><div class="wrap">
+  <a class="crumb-back" href="../../" onclick="if(history.length>1){history.back();return false;}" aria-label="Back" title="Back"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+  <ol class="crumb-trail">
+    <li><a href="../../">Home</a></li>
+    <li aria-current="page">Promotions Hub</li>
+  </ol>
+</div></nav>
+
+<section class="fold" style="--bg:url(cases/hub-promocoes/assets/hero.webp)">
+  <div class="fold-inner wrap">
+    <span class="eyebrow">02 · Web product · Internal tool</span>
+    <h1>Promotions Hub</h1>
+    <p class="fold-sub">The CRM can now create, organize, and publish promotions without waiting for a new deploy.</p>
+    <dl class="fold-info">
+      <div><dt>My role</dt><dd>Concept and design of the page, the CMS, and the dashboard</dd></div>
+      <div><dt>Users</dt><dd>CRM</dd></div>
+      <div><dt>Platform</dt><dd>Web · 2 brands</dd></div>
+      <div><dt>Status</dt><dd>In use</dd></div>
+    </dl>
+  </div>
+</section>
+
+<main class="wrap">
+
+  <!-- RESUMO -->
+  <div class="resumo">
+    <div class="resumo-label">SUMMARY</div>
+    <p>I designed the promotions showcase, the CMS used to manage the cards, and the data dashboard. Before, publishing a promotion went through the development team. The deploy took a few minutes, but the whole process could take more than 24 hours.</p>
+  </div>
+
+  <section>
+    <h2>The problem</h2>
+    <p class="muted">The CRM depended on another team to put a promotion live or change a published card. There was also no place to check views, clicks, and other information about showcase usage.</p>
+  </section>
+
+  <section>
+    <h2>Before and after</h2>
+    <div class="cmp">
+      <div><h3>Before</h3><ul><li>The CRM asked development to publish</li><li>Showcase changes required a deploy</li><li>There was no usage data per card</li></ul></div>
+      <div class="good"><h3>With the hub</h3><ul><li>The CRM creates and schedules cards in the CMS</li><li>Adjust order and highlight without a deploy</li><li>Check views and clicks on the dashboard</li></ul></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>How the CRM publishes</h2>
+    <p class="muted">The CMS lets users create, order, highlight, and schedule promotions. The preview follows the fields as they are filled in, so the analyst sees how the card will look in the showcase.</p>
+    <div class="pipe">
+      <div class="pipe-visual">
+        <div class="promo reveal">
+          <span class="promo-badge">FEATURED</span>
+          <div class="promo-body">
+            <b>Vaidebet Pool</b>
+            <p>Guess the match score and win spins!</p>
+            <span class="promo-cta">Learn more →</span>
+          </div>
+          <span class="sk" aria-hidden="true"></span>
+        </div>
+        <p class="pipe-cap">Featured card in the showcase.</p>
+      </div>
+      <ol class="steps">
+        <li><span class="step-n">1</span><div class="step-b"><b>Creates the card</b><span>Fill in the title, text, image, and link.</span></div></li>
+        <li><span class="step-n">2</span><div class="step-b"><b>Reorder and highlight</b><span>Drag the cards and pick the showcase highlight.</span></div></li>
+        <li><span class="step-n">3</span><div class="step-b"><b>Schedule</b><span>Sets the start and end dates.</span></div></li>
+        <li><span class="step-n">4</span><div class="step-b"><b>Publishes without a deploy</b><span>The CMS updates the site showcase.</span></div></li>
+        <li><span class="step-n">5</span><div class="step-b"><b>Track it on the dashboard</b><span>Check views, clicks, and searches.</span></div></li>
+      </ol>
+    </div>
+    <div class="pipe-tools">
+      <span class="chip"><b>CMS</b><span>· Cards and preview</span></span>
+      <span class="chip"><b>Scheduling</b><span>· Start and end</span></span>
+      <span class="chip"><b>Analytics</b><span>· Usage per card</span></span>
+      <span class="chip"><b>2 brands</b><span>· Same CMS</span></span>
+    </div>
+  </section>
+
+  <section>
+    <h2>The data dashboard</h2>
+    <p class="muted">The dashboard gathers view, click, search, and device access data.</p>
+
+    <div class="promodash">
+      <div class="dash-top"><span class="k">Data · Vaidebet — Promotions</span><span class="pill">Last 7 days</span></div>
+
+      <div class="dstats">
+        <div class="dstat"><div class="lbl">Views</div><div class="val"><span data-to="128">0</span><small>+16%</small></div><div class="sub">period Jul 21–23</div></div>
+        <div class="dstat"><div class="lbl">Clicks</div><div class="val"><span data-to="36">0</span><small>+42%</small></div><div class="sub">3 active days</div></div>
+        <div class="dstat"><div class="lbl">CTR</div><div class="val"><span data-to="28.1" data-fmt="pct">0</span><small>+3,2%</small></div><div class="sub">36 of 128 views</div></div>
+        <div class="dstat"><div class="lbl">Most clicked card</div><div class="val" style="font-size:22px">Missions</div><div class="sub">5 clicks · 14% of total</div></div>
+      </div>
+
+      <div class="dash-row">
+        <div class="blk">
+          <h4>Desktop × Mobile</h4>
+          <div class="donut-wrap">
+            <svg class="donut" viewBox="0 0 118 118" style="--c:314.16;--off:172.79" aria-hidden="true">
+              <circle class="trk" cx="59" cy="59" r="50"/>
+              <circle class="arc" cx="59" cy="59" r="50"/>
+            </svg>
+            <div class="leg">
+              <span><i style="background:var(--accent)"></i>Desktop <b>45%</b></span>
+              <span class="mut"><i style="background:color-mix(in srgb,var(--muted) 45%,transparent)"></i>Mobile 55%</span>
+            </div>
+          </div>
+        </div>
+        <div class="blk">
+          <h4>Most clicked cards</h4>
+          <div class="ranks">
+            <div class="rank"><span>Missions</span><span class="tr"><span class="fl" style="--p:1"></span></span></div>
+            <div class="rank"><span>Join us on Telegram</span><span class="tr"><span class="fl" style="--p:.97"></span></span></div>
+            <div class="rank"><span>Test</span><span class="tr"><span class="fl" style="--p:.93"></span></span></div>
+            <div class="rank"><span>Vaidebet Tournaments</span><span class="tr"><span class="fl" style="--p:.62"></span></span></div>
+            <div class="rank"><span>We're on WhatsApp</span><span class="tr"><span class="fl" style="--p:.6"></span></span></div>
+            <div class="rank"><span>Early Payment</span><span class="tr"><span class="fl" style="--p:.58"></span></span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="blk" style="margin-top:12px">
+        <h4>Clicks per day</h4>
+        <div class="spark">
+          <svg viewBox="0 0 300 120" preserveAspectRatio="none" aria-hidden="true">
+            <path class="area" d="M0,105 C50,101 85,98 120,90 C160,81 190,66 220,48 C248,31 272,16 300,8 L300,120 L0,120 Z"/>
+            <path class="ln" pathLength="1" d="M0,105 C50,101 85,98 120,90 C160,81 190,66 220,48 C248,31 272,16 300,8"/>
+          </svg>
+          <div class="xax"><span>21/07</span><span>22/07</span><span>23/07</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Screens</h2>
+    <p class="muted">Product screenshots prepared for the portfolio — the data dashboard, the CMS, and the card editor.</p>
+    <figure class="shot">
+      <img src="../../../cases/hub-promocoes/assets/painel.webp" data-full="../../../cases/hub-promocoes/assets/painel-full.webp" alt="Hub data dashboard on desktop and mobile" loading="lazy" width="1800" height="771">
+      <figcaption>Data dashboard — desktop and mobile.</figcaption>
+    </figure>
+    <figure class="shot">
+      <img src="../../../cases/hub-promocoes/assets/cms.webp" data-full="../../../cases/hub-promocoes/assets/cms-full.webp" alt="CMS with the card list and the hub preview" loading="lazy" width="1800" height="771">
+      <figcaption>CMS: card list and hub preview.</figcaption>
+    </figure>
+    <figure class="shot">
+      <img src="../../../cases/hub-promocoes/assets/editor.webp" data-full="../../../cases/hub-promocoes/assets/editor-full.webp" alt="Card editor with Data, Links, and UTM &amp; Modal tabs" loading="lazy" width="1800" height="1012">
+      <figcaption>Card editor: data, links, UTM, and modal.</figcaption>
+    </figure>
+  </section>
+
+  <section>
+    <h2>Result</h2>
+    <div class="stats">
+      <div class="stat"><b>Publishing without <span class="g">deploy</span></b><span>The CRM can manage the cards directly.</span></div>
+      <div class="stat"><b><span class="g">Two</span> brands</b><span>The same tool serves two of the group's brands.</span></div>
+      <div class="stat"><b>Decision <span class="g">with data</span></b><span>keeping or dropping a card now looks at usage, not opinion</span></div>
+    </div>
+    <p class="muted" style="margin-top:18px">The team stays in charge of content and assets, but publishing cards no longer requires involving development.</p>
+  </section>
+
+  <section>
+    <h2>Other projects</h2>
+    <div class="ob"><a class="big" href="../automacao-ia/"><span class="th"><img src="../../../cases/automacao-ia/assets/hero.webp" alt="Cover of the Cover automation with AI case study" loading="lazy"></span><span class="bd"><span class="k">Next case</span><b>Cover automation with AI</b><span class="tg">Web product · AI pipeline</span><p>I designed and implemented an AI workflow that finds references, prepares the compositions, builds the files in Figma, and publishes the covers.</p><span class="cta">View case <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span></span></a><a class="sm" href="../sao-joao-2k25/"><span class="th"><img src="../../../cases/sao-joao-2k25/assets/app-sao-joao-2k25-telas-mapa-home-programacao.webp" alt="Cover of the São João 2K25 App case study" loading="lazy"></span><span><b>São João 2K25 App</b><p>Event app — schedule and map</p></span><span class="ar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span></a><a class="sm" href="../feedback-org/"><span class="th"><img src="../../../cases/feedback-org/assets/feedback-hero.webp" alt="Cover of the Feedback ORG case study" loading="lazy"></span><span><b>Feedback ORG</b><p>Organizational climate survey</p></span><span class="ar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span></a></div>
+  </section>
+
+</main>
+
+<footer><div class="wrap">
+  Portfolio of <a href="https://www.linkedin.com/in/clleytonbraga/" target="_blank" rel="noopener">Cleyton Braga</a> | 2026
+</div></footer>
+
+<script>
+/* Reveal + count-up ao rolar — dispara as animações dos blocos do dashboard/card. */
+(function () {
+  var rm = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function countUp(el) {
+    var to = parseFloat(el.dataset.to), pct = el.dataset.fmt === 'pct', dur = 1100, t0 = null;
+    var out = function (v) { return pct ? v.toFixed(1) + '%' : Math.round(v).toLocaleString('en-US'); };
+    if (rm) { el.textContent = out(to); return; }
+    (function step(t) { t0 = t0 || t; var p = Math.min(1, (t - t0) / dur), e = 1 - Math.pow(1 - p, 3);
+      el.textContent = out(to * e); if (p < 1) requestAnimationFrame(step); })(performance.now());
+  }
+  var io = new IntersectionObserver(function (es) {
+    es.forEach(function (e) {
+      if (!e.isIntersecting) return;
+      e.target.classList.add('in');
+      if (e.target.classList.contains("promodash")) e.target.querySelectorAll('[data-to]').forEach(countUp);
+      io.unobserve(e.target);
+    });
+  }, { threshold: 0.25 });
+  document.querySelectorAll('.promodash, .reveal').forEach(function (el) { io.observe(el); });
+})();
+</script>
+
+<script>
+/* Lightbox / carrossel das telas: clique abre em overlay, com zoom e miniaturas. */
+(function () {
+  var imgs = Array.prototype.slice.call(document.querySelectorAll('.shot img'));
+  if (!imgs.length) return;
+  var items = imgs.map(function (im) {
+    var fig = im.closest('figure'), fc = fig && fig.querySelector('figcaption');
+    return { full: im.getAttribute('data-full') || im.src, thumb: im.src, cap: fc ? fc.textContent : im.alt, alt: im.alt };
+  });
+
+  var lb = document.createElement('div');
+  lb.className = 'lb'; lb.setAttribute('role', 'dialog'); lb.setAttribute('aria-modal', 'true'); lb.setAttribute('aria-label', 'Screen viewer');
+  lb.innerHTML =
+    '<div class="lb-backdrop"></div>' +
+    '<div class="lb-dialog">' +
+      '<div class="lb-bar"><span class="lb-count"></span><button class="lb-close" type="button" aria-label="Close">✕</button></div>' +
+      '<div class="lb-stage">' +
+        '<button class="lb-arrow lb-prev" type="button" aria-label="Previous screen">‹</button>' +
+        '<img class="lb-img" alt="" draggable="false" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==">' +
+        '<button class="lb-arrow lb-next" type="button" aria-label="Next screen">›</button>' +
+      '</div>' +
+      '<div class="lb-cap"></div>' +
+      '<div class="lb-thumbs"></div>' +
+    '</div>';
+  document.body.appendChild(lb);
+
+  var stage = lb.querySelector('.lb-stage'), img = lb.querySelector('.lb-img'),
+      cap = lb.querySelector('.lb-cap'), count = lb.querySelector('.lb-count'),
+      thumbsWrap = lb.querySelector('.lb-thumbs');
+
+  items.forEach(function (it, i) {
+    var t = document.createElement('img');
+    t.className = 'lb-thumb'; t.src = it.thumb; t.alt = it.alt;
+    t.addEventListener('click', function () { show(i); });
+    thumbsWrap.appendChild(t);
+  });
+  var thumbEls = Array.prototype.slice.call(thumbsWrap.children);
+
+  var cur = 0, scale = 1, tx = 0, ty = 0, lastReturn = null;
+  function apply() { img.style.transform = 'translate(' + tx + 'px,' + ty + 'px) scale(' + scale + ')'; }
+  function resetZoom() { scale = 1; tx = 0; ty = 0; img.classList.remove('zoomed'); apply(); }
+  function clampPan() {
+    var r = img.getBoundingClientRect(), s = stage.getBoundingClientRect();
+    var mx = Math.max(0, (r.width - s.width) / 2 + 24), my = Math.max(0, (r.height - s.height) / 2 + 24);
+    tx = Math.max(-mx, Math.min(mx, tx)); ty = Math.max(-my, Math.min(my, ty));
+  }
+  function setZoom(v) { scale = Math.min(4, Math.max(1, v)); if (scale <= 1) { resetZoom(); return; } img.classList.add('zoomed'); clampPan(); apply(); }
+
+  function show(i) {
+    cur = (i + items.length) % items.length; resetZoom();
+    img.src = items[cur].full; img.alt = items[cur].alt;
+    cap.textContent = items[cur].cap; count.textContent = (cur + 1) + ' / ' + items.length;
+    thumbEls.forEach(function (t, k) { t.classList.toggle('active', k === cur); });
+    thumbEls[cur].scrollIntoView({ inline: 'center', block: 'nearest' });
+  }
+  function open(i) { lastReturn = document.activeElement; show(i); lb.classList.add('open'); document.body.classList.add('lb-lock'); lb.querySelector('.lb-close').focus(); }
+  function close() { lb.classList.remove('open'); document.body.classList.remove('lb-lock'); if (lastReturn && lastReturn.focus) lastReturn.focus(); }
+
+  imgs.forEach(function (im, i) { im.addEventListener('click', function () { open(i); }); });
+  lb.querySelector('.lb-close').addEventListener('click', close);
+  lb.querySelector('.lb-next').addEventListener('click', function () { show(cur + 1); });
+  lb.querySelector('.lb-prev').addEventListener('click', function () { show(cur - 1); });
+  lb.querySelector('.lb-backdrop').addEventListener('click', close);
+  stage.addEventListener('click', function (e) { if (e.target === stage) close(); });
+
+  document.addEventListener('keydown', function (e) {
+    if (!lb.classList.contains('open')) return;
+    if (e.key === 'Escape') close();
+    else if (e.key === 'ArrowRight') show(cur + 1);
+    else if (e.key === 'ArrowLeft') show(cur - 1);
+    else if (e.key === '+' || e.key === '=') setZoom(scale + 0.4);
+    else if (e.key === '-') setZoom(scale - 0.4);
+  });
+  stage.addEventListener('wheel', function (e) { if (!lb.classList.contains('open')) return; e.preventDefault(); setZoom(scale + (e.deltaY < 0 ? 0.3 : -0.3)); }, { passive: false });
+
+  var down = false, moved = false, sx = 0, sy = 0, otx = 0, oty = 0;
+  img.addEventListener('pointerdown', function (e) { down = true; moved = false; sx = e.clientX; sy = e.clientY; otx = tx; oty = ty; try { img.setPointerCapture(e.pointerId); } catch (x) {} });
+  img.addEventListener('pointermove', function (e) {
+    if (!down) return;
+    if (Math.abs(e.clientX - sx) > 5 || Math.abs(e.clientY - sy) > 5) moved = true;
+    if (scale > 1 && moved) { img.classList.add('dragging'); tx = otx + (e.clientX - sx); ty = oty + (e.clientY - sy); clampPan(); apply(); }
+  });
+  img.addEventListener('pointerup', function (e) { img.classList.remove('dragging'); if (down && !moved) setZoom(scale > 1 ? 1 : 2.2); down = false; try { img.releasePointerCapture(e.pointerId); } catch (x) {} });
+})();
+</script>
+</body>
+</html>

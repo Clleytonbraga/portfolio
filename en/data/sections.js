@@ -1,0 +1,33 @@
+/* Seções da home — edite aqui. A apresentação fica em home.js + styles.css.
+   num       índice exibido no cabeçalho editorial
+   accent    cor de acento (dessaturada de propósito)
+   keywords  até 3 linhas do cabeçalho editorial ([] = sem palavras-chave)
+   title     título vertical (painel fechado) e nome acessível
+   href      destino do painel (null = painel expande inline, não é link)
+   img       fundo do painel (caminho a partir da raiz) ou null
+   body      id do <template> com o conteúdo expandido em index.html
+   fixed     true = painel aberto por padrão (apresentação)
+   variant   classe extra opcional (ex.: "col--form", "col--cases")
+
+   Estrutura v2: 01 Quem sou eu · 02 Produto web · 03 Gamificação · 04 SaaS e apps · 05 Contato.
+   As abas 02/03/04 expandem inline numa lista de cases (não têm página de hub).
+   "Marcas atendidas" saiu da home → agora é a faixa no /sobre (Dilis incluída). */
+window.SECTIONS = [
+  { num: '01', accent: '#e3b341', keywords: [],
+    title: 'About me', href: 'sobre/', img: null, body: 'tpl-about', fixed: true },
+
+  { num: '02', accent: '#5fd49a', keywords: ['Strategy', 'Design', 'Results'],
+    title: 'Web product', href: null, /* lista inline dos cases no painel (tpl-produto) */
+    img: '../cases/automacao-ia/assets/hero.webp', body: 'tpl-cases', variant: 'col--cases' },
+
+  { num: '03', accent: '#ec6a7f', keywords: ['Games', 'Experiences', 'Interaction'],
+    title: 'Gamification', href: null,
+    img: '../cases/game-design/assets/maizena.webp', body: 'tpl-games', variant: 'col--cases' },
+
+  { num: '04', accent: '#eea25c', keywords: ['Tools', 'Flows', 'Data'],
+    title: 'SaaS and apps', href: null,
+    img: '../cases/feedback-org/assets/hero.webp', body: 'tpl-saas', variant: 'col--cases' },
+
+  { num: '05', accent: '#a98bf0', keywords: ['Connections', 'Opportunities', 'New challenges'],
+    title: 'Let\'s talk?', href: null, img: null, body: 'tpl-contato', variant: 'col--form' }
+];

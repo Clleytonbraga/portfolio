@@ -1,0 +1,347 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>About me · Cleyton Braga | UX/UI &amp; Product Designer</title>
+<meta name="description" content="Cleyton Braga, Product Designer: web product and game design. Career, how I work and tools.">
+<!-- Open Graph / preview de compartilhamento -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Cleyton Braga">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="About me · Cleyton Braga | UX/UI &amp; Product Designer">
+<meta property="og:description" content="Cleyton Braga, Product Designer: web product and game design. Career, how I work and tools.">
+<meta property="og:url" content="https://cleytonbraga.com/en/sobre/">
+<meta property="og:image" content="https://cleytonbraga.com/assets/og-cover.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Cleyton Braga — UX/UI &amp; Product Designer">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="About me · Cleyton Braga | UX/UI &amp; Product Designer">
+<meta name="twitter:description" content="Cleyton Braga, Product Designer: web product and game design. Career, how I work and tools.">
+<meta name="twitter:image" content="https://cleytonbraga.com/assets/og-cover.jpg">
+<link rel="canonical" href="https://cleytonbraga.com/en/sobre/">
+<link rel="alternate" hreflang="pt-BR" href="https://cleytonbraga.com/sobre/">
+<link rel="alternate" hreflang="en" href="https://cleytonbraga.com/en/sobre/">
+<link rel="alternate" hreflang="x-default" href="https://cleytonbraga.com/sobre/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+
+<link rel="stylesheet" href="../../styles.css?v=70">
+<style>:root{ --accent:#e3b341; }
+/* Formação e ferramentas · B (dois painéis, estilo .contact-card) */
+.vt-tool{ display:flex; flex-direction:column; align-items:center; gap:8px; text-align:center; }
+.vt-n{ font-size:13px; color:var(--fg); font-weight:600; } .vt-u{ font-size:12px; color:var(--muted); line-height:1.35; }
+.k{ font-size:12px; font-weight:700; letter-spacing:.12em; text-transform:uppercase; color:var(--muted); }
+/* B — dois painéis */
+.p2{ margin-top:28px; display:grid; grid-template-columns:1fr 1.25fr; gap:18px; }
+.p2>div{ background:transparent; border:1px solid var(--line); border-radius:var(--r-soft); padding:30px 34px; }  /* = .contact-card */
+.p2 h3{ margin:0 0 20px; font-size:18px; display:flex; align-items:center; gap:10px; } .p2 h3 svg{ width:22px; height:22px; color:var(--accent); }
+.deg{ display:grid; grid-template-columns:110px 1fr; gap:16px; padding:16px 0; border-top:1px solid var(--line); }
+.deg:first-of-type{ border-top:0; padding-top:0; }
+.deg .y{ font-size:15px; font-weight:700; color:var(--accent); } .deg b{ display:block; font-size:16px; } .deg span{ display:block; margin-top:4px; color:var(--muted); font-size:14px; }
+.grp + .grp{ margin-top:22px; padding-top:22px; border-top:1px solid var(--line); }
+.grp .k{ display:block; margin-bottom:14px; }
+.grp-row{ display:flex; gap:24px; } .grp-row .vt-tool{ width:84px; }
+
+@media(max-width:720px){ .p2{ grid-template-columns:1fr; gap:14px; } .p2>div{ padding:24px 22px; }
+  .deg{ grid-template-columns:1fr; gap:4px; } .grp-row{ flex-wrap:wrap; gap:12px 20px; } .grp-row .vt-tool{ width:76px; } }
+
+
+</style>
+<style>
+/* largura padronizada pelo case 1: .wrap do shared (max 860 / gutter 24) */
+
+/* ---- HERO = dobra full-bleed com a imagem do Figma (padrão case 1) ---- */
+/* véu: topo leve (mostra o leque de thumbs), fundo escuro p/ legibilidade do texto */
+.fold::after{ background:linear-gradient(180deg,
+  rgba(12,13,16,.34) 0%, rgba(12,13,16,.20) 28%,
+  rgba(12,13,16,.52) 58%, rgba(12,13,16,.88) 82%, #0c0d10 100%); }
+/* conteúdo foto+texto ancorado na base da dobra (1152 = Figma) */
+.fold-inner.hero-grid{ display:grid; grid-template-columns:minmax(0,300px) 1fr; gap:48px;
+  align-items:center; padding-top:40px; padding-bottom:64px; }
+.hero-photo{ margin:0; aspect-ratio:4/5; border-radius:var(--r); overflow:hidden;
+  border:1px solid color-mix(in srgb,var(--fg) 14%,transparent); box-shadow:0 14px 44px rgba(0,0,0,.5); }
+.hero-photo img{ width:100%; height:100%; object-fit:cover; object-position:50% 22%; display:block; border:0; border-radius:0; }
+.hero-text h1{ font-size:clamp(36px,6vw,60px); line-height:1; letter-spacing:-.03em; margin:0;
+  text-shadow:0 2px 24px rgba(0,0,0,.55), 0 1px 2px rgba(0,0,0,.4); }
+.hero-role{ font-size:clamp(15px,2.2vw,19px); color:var(--accent); font-weight:600; margin:14px 0 0;
+  text-shadow:0 1px 14px rgba(0,0,0,.65); }
+.hero-lede{ color:var(--fg); font-size:17px; line-height:1.55; margin:18px 0 0; max-width:60ch;
+  text-shadow:0 1px 14px rgba(0,0,0,.65); }
+.hero-info{ display:flex; gap:28px; flex-wrap:wrap; margin:24px 0 0; padding-top:0; border-top:0; }
+.hero-info dt{ color:var(--muted); font-size:12px; text-transform:uppercase; letter-spacing:.05em; text-shadow:0 1px 10px rgba(0,0,0,.6); }
+.hero-info dd{ margin:4px 0 0; font-weight:500; font-size:15px; text-shadow:0 1px 12px rgba(0,0,0,.65); }
+@media(max-width:720px){
+  /* mobile (Figma): a própria foto full-bleed é o fundo — sem o leque de thumbs */
+  .fold{ min-height:auto; }
+  .fold::before,.fold::after{ display:none; }
+  .fold-inner.hero-grid{ display:block; padding-top:0; padding-bottom:0; }
+  .hero-photo{ width:100vw; margin-left:calc(50% - 50vw); height:62vh; aspect-ratio:auto;
+    border-radius:0; border:0; box-shadow:none; position:relative; }
+  .hero-photo img{ object-position:50% 16%; }
+  .hero-photo::after{ content:""; position:absolute; inset:0;
+    background:linear-gradient(180deg,transparent 40%,rgba(12,13,16,.45) 62%,#0c0d10 100%); }
+  .hero-text{ position:relative; z-index:1; margin-top:-130px; }
+  .hero-text h1{ font-size:44px; }
+}
+
+/* ---- "O que andei criando" — trio de cards ---- */
+.cards3{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:24px}
+.cards3 .card .thumb{aspect-ratio:37/13}
+.cards3 .card h3{color:var(--fg)}
+@media(max-width:720px){ .cards3{grid-template-columns:1fr} }
+
+/* ---- Trajetória (agrupada por empresa) ---- */
+.trail{margin-top:24px;border-left:1px solid var(--line);padding-left:0}
+.trail-group{display:grid;grid-template-columns:300px 1fr;gap:24px;padding:0 0 30px 29px;position:relative}
+.trail-group:last-child{padding-bottom:0}
+.trail-group::before{content:"";position:absolute;left:-6px;top:4px;width:11px;height:11px;border-radius:50%;background:var(--accent)}
+.trail-when .period{display:block;color:var(--accent);font-size:13px;letter-spacing:.03em}
+.trail-when .org{display:block;font-weight:600;font-size:16px;margin-top:4px}
+.trail-roles{display:grid;gap:14px}
+.role-row{display:grid;grid-template-columns:auto 1fr;gap:18px;align-items:start}
+.role-pill{justify-self:start;background:#1b1d23;border:1px solid var(--line);border-radius:999px;padding:7px 15px;font-weight:600;font-size:14px;white-space:nowrap}
+.role-row p{margin:0;color:var(--muted);font-size:15px;line-height:1.5;max-width:62ch}
+.role-row.plain{grid-template-columns:1fr}
+.role-row.plain b{display:block;font-size:16px;margin:0 0 4px}
+@media(max-width:720px){
+  .trail-group{grid-template-columns:1fr;gap:14px}
+  .role-row{grid-template-columns:1fr;gap:6px}
+}
+
+/* ---- Game design — cards horizontais ---- */
+.gcards{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:24px}
+.gcard{width:100%;display:grid;grid-template-columns:0.75fr 1.25fr;min-height:200px;border:1px solid #23262e;border-radius:24px;background:#15171c;overflow:hidden;color:var(--fg);box-shadow:0 4px 14px rgba(0,0,0,.22);transition:border-color .15s,transform .15s,box-shadow .15s}
+.gcard:hover{border-color:var(--accent);transform:translateY(-2px);text-decoration:none}
+.gthumb{order:-1;min-height:100%;background-color:#000;background-position:center;background-repeat:no-repeat;background-size:contain;background-origin:content-box;padding:24px 20px}
+.gbody{display:flex;min-width:0;flex-direction:column;justify-content:space-between;gap:14px;padding:18px 20px}
+.gtop{display:flex;flex-direction:column;gap:14px}
+.gbody b{font-size:18px;font-weight:600;line-height:1.25;color:#f2f3f5}
+.gbody p{margin:0;font-size:14px;line-height:1.5;color:#9aa0ac}
+.gfoot{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.gtags{display:flex;flex-wrap:wrap;gap:8px;margin:0}
+.gtags span{border:1px solid #23262e;border-radius:999px;padding:4px 11px;font-size:12px;color:#9aa0ac}
+.garrow{flex:none;display:block;width:32px;height:32px;color:var(--accent)}
+.garrow svg{display:block;width:100%;height:100%}
+@media(max-width:720px){.gcards{grid-template-columns:1fr}}
+@media(max-width:560px){.gcard{grid-template-columns:96px 1fr;min-height:0}.gthumb{padding:16px 12px}.gbody{gap:10px;padding:14px}.gtop{gap:8px}.gbody b{font-size:15px;line-height:1.2}.gbody p{font-size:12.5px;line-height:1.4}.gtags{gap:6px}.gtags span{padding:3px 9px;font-size:11px}.garrow{width:26px;height:26px}}
+
+/* ---- Formação e ferramentas (empilhado, como no Figma) ---- */
+.ff{display:flex;flex-direction:column;gap:24px;margin-top:24px}
+.ff-edu{display:flex;flex-direction:column;gap:16px}
+.edu{display:flex;align-items:center;gap:16px}
+.edu svg{width:32px;height:32px;color:var(--muted);flex:none}
+.edu .lbl{display:block;color:var(--fg);font-weight:600;font-size:15px}
+.edu .deg{display:block;color:var(--muted);font-size:14px;margin:2px 0}
+.edu .yr{display:block;color:var(--muted);font-size:13px}
+.ff-rule{height:1px;background:var(--line)}
+/* linha única quando cabe; quebra sozinha só em tela estreita (mobile) */
+.ff-tools{display:flex;gap:18px;flex-wrap:wrap;justify-content:flex-start}
+.tool{width:72px;text-align:center}
+.tool-ic{width:48px;height:48px;border-radius:14px;background:var(--panel);border:1px solid var(--line);display:grid;place-items:center;margin:0 auto}
+.tool-ic svg{width:22px;height:22px;color:var(--fg)}
+.tool-mark{font:800 18px/1 "Inter",system-ui,sans-serif;letter-spacing:-.03em;color:var(--fg)}
+.tool>span:last-child{display:block;font-size:12px;color:var(--muted);margin-top:8px}
+@media(max-width:720px){ .ff-tools{margin-left:0} }
+
+.cta-row{display:flex;gap:12px;flex-wrap:wrap;margin-top:20px}
+.cta-row a{border:1px solid var(--line);border-radius:999px;padding:9px 16px;color:var(--fg);font-size:14px}
+.cta-row a:hover{border-color:var(--accent);text-decoration:none}
+
+/* ---- Marcas atendidas: logos maiores + menos respiro (título↔faixa↔próxima) ---- */
+main section:last-of-type{ padding-bottom:8px; }          /* "Marcas atendidas" perto da faixa */
+.brands-strip{ padding:0 0 12px; }                        /* era 8 0 64 */
+.brands-strip .marquee{ margin-top:14px; }               /* era 28 */
+.brands-strip .marquee-track img{ max-height:44px; max-width:150px; }  /* maiores (era 32/110) */
+
+/* ---- Contato (painel, como no Figma) ---- */
+.contact{padding:40px 0 80px}
+.contact-card{border:1px solid var(--line);border-radius:var(--r-soft);padding:30px 34px}
+.contact h2{font-size:clamp(34px,5vw,58px);line-height:1.02;letter-spacing:-.03em;margin:0 0 14px}
+.contact-lede{color:var(--fg);font-size:clamp(17px,2vw,21px);line-height:1.5;margin:0 0 6px;max-width:600px}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ProfilePage",
+  "url": "https://cleytonbraga.com/en/sobre/",
+  "inLanguage": "en",
+  "mainEntity": {
+    "@id": "https://cleytonbraga.com/#cleyton"
+  }
+}
+</script>
+</head>
+<body>
+
+<header class="topbar"><div class="wrap">
+  <span class="brand">
+    <a class="name" href="../">Cleyton Braga</a>
+    <span class="dash">|</span>
+    <span class="role">UX/UI &amp; Product Designer</span>
+  </span>
+  <nav>
+    <a class="btn-lang" href="../../sobre/" hreflang="pt-BR" lang="pt-BR" aria-label="Ver em português" title="Ver em português">PT</a>
+    <a class="btn-cv" href="../../assets/curriculo-en.pdf" download="Cleyton_Braga_CV_2026_EN.pdf">Download résumé ↓</a>
+  </nav>
+</div></header>
+<nav class="crumbs" aria-label="You are in"><div class="wrap">
+  <a class="crumb-back" href="../" onclick="if(history.length>1){history.back();return false;}" aria-label="Back" title="Back"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+  <ol class="crumb-trail">
+    <li><a href="../">Home</a></li>
+    <li aria-current="page">About me</li>
+  </ol>
+</div></nav>
+
+<section class="fold" style="--bg:url(sobre/assets/hero-bg.webp)">
+  <div class="fold-inner wrap hero-grid">
+    <figure class="hero-photo"><img loading="lazy" src="../../assets/cleyton.jpg" alt="Cleyton Braga" width="1254" height="1254"></figure>
+    <div class="hero-text">
+      <h1>Cleyton Braga</h1>
+      <p class="hero-role">Product Designer · UX/UI and digital products</p>
+      <p class="hero-lede">I work on web and mobile interfaces, from internal tools to consumer-facing products. I also build gamification projects, combining game rules and interface design. When a process holds the team back, I use AI to remove the bottleneck.</p>
+      <dl class="hero-info">
+        <div><dt>Experience</dt><dd>8+ years in digital design</dd></div>
+        <div><dt>Location</dt><dd>Campina Grande, PB · remote</dd></div>
+        <div><dt>Languages</dt><dd>Portuguese · basic English</dd></div>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<main class="wrap">
+
+  <section>
+    <h2>What I've been building</h2>
+    <p class="muted">At BPX Group, I worked on products for betting brands, mainly Vaidebet and Betpix365. I took part in conversion and gamification projects and built solutions to reduce manual tasks and the dependency between the CRM, creative, and development teams.</p>
+    <div class="cards3">
+      <a class="card" href="../cases/hub-promocoes/">
+        <div class="thumb" style="background-image:url(../../cases/hub-promocoes/assets/hero.webp)"></div>
+        <div class="body"><h3>Promotions Hub →</h3><p>CMS and data dashboard for the CRM team</p><p class="ver-case">View case →</p></div>
+      </a>
+      <a class="card" href="../cases/feedback-org/">
+        <div class="thumb" style="background-image:url(../../cases/feedback-org/assets/feedback-hero.webp)"></div>
+        <div class="body"><h3>Feedback ORG →</h3><p>Climate surveys and HR dashboards</p><p class="ver-case">View case →</p></div>
+      </a>
+      <a class="card" href="../cases/sao-joao-2k25/">
+        <div class="thumb" style="background-image:url(../../cases/sao-joao-2k25/assets/app-sao-joao-2k25-telas-mapa-home-programacao.webp)"></div>
+        <div class="body"><h3>São João 2K25 App →</h3><p>Official app with schedule, map, and missions</p><p class="ver-case">View case →</p></div>
+      </a>
+    </div>
+  </section>
+
+  <section>
+    <h2>Career</h2>
+    <div class="trail">
+      <div class="trail-group">
+        <div class="trail-when"><span class="period">Jun 2024 – Oct 2026</span><span class="org">BPX Group</span></div>
+        <div class="trail-roles">
+          <div class="role-row"><span class="role-pill">UX Designer, Web Product</span><p>Conversion journeys, gamification components, and internal tools.</p></div>
+          <div class="role-row"><span class="role-pill">Head of Design, CRM</span><p>Led 2 designers. Gamification campaigns.</p></div>
+          <div class="role-row"><span class="role-pill">Art Director</span><p>Multichannel campaigns, from idea to publishing.</p></div>
+        </div>
+      </div>
+      <div class="trail-group">
+        <div class="trail-when"><span class="period">Jun 2022 – Apr 2025</span><span class="org">Dilis Studio (freelance)</span></div>
+        <div class="trail-roles"><div class="role-row plain"><b>UX and interfaces</b><p>Products like HUB2 and Feedback ORG, plus games and activations for Pepsi, Petrobras, Brisanet, SESI-SP, and São Braz.</p></div></div>
+      </div>
+      <div class="trail-group">
+        <div class="trail-when"><span class="period">Jun 2019 – Jun 2022</span><span class="org">Bravo Comunicação</span></div>
+        <div class="trail-roles"><div class="role-row plain"><b>Creative Director</b><p>Team of 3, branding, and performance campaigns.</p></div></div>
+      </div>
+      <div class="trail-group">
+        <div class="trail-when"><span class="period">2016 – 2018</span><span class="org">Freelance</span></div>
+        <div class="trail-roles"><div class="role-row plain"><b>Graphic designer and art direction</b><p>Start of my career.</p></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Education and tools</h2><div class="p2"><div><h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M12 4 2 9l10 5 8-4"></path><path d="M6 11.5V16c0 1.1 2.7 3 6 3s6-1.9 6-3v-4.5"></path><path d="M20 9v5"></path></svg><span>Education</span></h3><div class="deg"><span class="y">2007–2009</span><div><b>Associate degree in Information Technology</b><span>IFPB</span></div></div><div class="deg"><span class="y">2018</span><div><b>Game Design and Digital Games</b><span>Unifacisa</span></div></div></div><div><h3>Tools</h3><div class="grp"><span class="k">Design</span><div class="grp-row"><div class="vt-tool"><span class="tool-ic"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M15.852 8.981h-4.588V0h4.588c2.476 0 4.49 2.014 4.49 4.49s-2.014 4.491-4.49 4.491zM12.735 7.51h3.117c1.665 0 3.019-1.355 3.019-3.019s-1.355-3.019-3.019-3.019h-3.117V7.51zm0 1.471H8.148c-2.476 0-4.49-2.014-4.49-4.49S5.672 0 8.148 0h4.588v8.981zm-4.587-7.51c-1.665 0-3.019 1.355-3.019 3.019s1.354 3.02 3.019 3.02h3.117V1.471H8.148zm4.587 15.019H8.148c-2.476 0-4.49-2.014-4.49-4.49s2.014-4.49 4.49-4.49h4.588v8.98zM8.148 8.981c-1.665 0-3.019 1.355-3.019 3.019s1.355 3.019 3.019 3.019h3.117V8.981H8.148zM8.172 24c-2.489 0-4.515-2.014-4.515-4.49s2.014-4.49 4.49-4.49h4.588v4.441c0 2.503-2.047 4.539-4.563 4.539zm-.024-7.51a3.023 3.023 0 0 0-3.019 3.019c0 1.665 1.365 3.019 3.044 3.019 1.705 0 3.093-1.376 3.093-3.068v-2.97H8.148zm7.704 0h-.098c-2.476 0-4.49-2.014-4.49-4.49s2.014-4.49 4.49-4.49h.098c2.476 0 4.49 2.014 4.49 4.49s-2.014 4.49-4.49 4.49zm-.097-7.509c-1.665 0-3.019 1.355-3.019 3.019s1.355 3.019 3.019 3.019h.098c1.665 0 3.019-1.355 3.019-3.019s-1.355-3.019-3.019-3.019h-.098z"></path></svg></span><span class="vt-n">Figma</span></div><div class="vt-tool"><span class="tool-ic"><span class="tool-mark">Ps</span></span><span class="vt-n">Photoshop</span></div><div class="vt-tool"><span class="tool-ic"><span class="tool-mark">AI</span></span><span class="vt-n">Illustrator</span></div><div class="vt-tool"><span class="tool-ic"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m4.7144 15.9555 4.7174-2.6471.079-.2307-.079-.1275h-.2307l-.7893-.0486-2.6956-.0729-2.3375-.0971-2.2646-.1214-.5707-.1215-.5343-.7042.0546-.3522.4797-.3218.686.0608 1.5179.1032 2.2767.1578 1.6514.0972 2.4468.255h.3886l.0546-.1579-.1336-.0971-.1032-.0972L6.973 9.8356l-2.55-1.6879-1.3356-.9714-.7225-.4918-.3643-.4614-.1578-1.0078.6557-.7225.8803.0607.2246.0607.8925.686 1.9064 1.4754 2.4893 1.8336.3643.3035.1457-.1032.0182-.0728-.164-.2733-1.3539-2.4467-1.445-2.4893-.6435-1.032-.17-.6194c-.0607-.255-.1032-.4674-.1032-.7285L6.287.1335 6.6997 0l.9957.1336.419.3642.6192 1.4147 1.0018 2.2282 1.5543 3.0296.4553.8985.2429.8318.091.255h.1579v-.1457l.1275-1.706.2368-2.0947.2307-2.6957.0789-.7589.3764-.9107.7468-.4918.5828.2793.4797.686-.0668.4433-.2853 1.8517-.5586 2.9021-.3643 1.9429h.2125l.2429-.2429.9835-1.3053 1.6514-2.0643.7286-.8196.85-.9046.5464-.4311h1.0321l.759 1.1293-.34 1.1657-1.0625 1.3478-.8804 1.1414-1.2628 1.7-.7893 1.36.0729.1093.1882-.0183 2.8535-.607 1.5421-.2794 1.8396-.3157.8318.3886.091.3946-.3278.8075-1.967.4857-2.3072.4614-3.4364.8136-.0425.0304.0486.0607 1.5482.1457.6618.0364h1.621l3.0175.2247.7892.522.4736.6376-.079.4857-1.2142.6193-1.6393-.3886-3.825-.9107-1.3113-.3279h-.1822v.1093l1.0929 1.0686 2.0035 1.8092 2.5075 2.3314.1275.5768-.3218.4554-.34-.0486-2.2039-1.6575-.85-.7468-1.9246-1.621h-.1275v.17l.4432.6496 2.3436 3.5214.1214 1.0807-.17.3521-.6071.2125-.6679-.1214-1.3721-1.9246L14.38 17.959l-1.1414-1.9428-.1397.079-.674 7.2552-.3156.3703-.7286.2793-.6071-.4614-.3218-.7468.3218-1.4753.3886-1.9246.3157-1.53.2853-1.9004.17-.6314-.0121-.0425-.1397.0182-1.4328 1.9672-2.1796 2.9446-1.7243 1.8456-.4128.164-.7164-.3704.0667-.6618.4008-.5889 2.386-3.0357 1.4389-1.882.929-1.0868-.0062-.1579h-.0546l-6.3385 4.1164-1.1293.1457-.4857-.4554.0608-.7467.2307-.2429 1.9064-1.3114Z"/></svg></span><span class="vt-n">Claude Design</span></div></div></div><div class="grp"><span class="k">3D and games</span><div class="grp-row"><div class="vt-tool"><span class="tool-ic"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.51 13.214c.046-.8.438-1.506 1.03-2.006a3.424 3.424 0 0 1 2.212-.79c.85 0 1.631.3 2.211.79.592.5.983 1.206 1.028 2.005.045.823-.285 1.586-.865 2.153a3.389 3.389 0 0 1-2.374.938 3.393 3.393 0 0 1-2.376-.938c-.58-.567-.91-1.33-.865-2.152M7.35 14.831c.006.314.106.922.256 1.398a7.372 7.372 0 0 0 1.593 2.757 8.227 8.227 0 0 0 2.787 2.001 8.947 8.947 0 0 0 3.66.76 8.964 8.964 0 0 0 3.657-.772 8.285 8.285 0 0 0 2.785-2.01 7.428 7.428 0 0 0 1.592-2.762 6.964 6.964 0 0 0 .25-3.074 7.123 7.123 0 0 0-1.016-2.779 7.764 7.764 0 0 0-1.852-2.043h.002L13.566 2.55l-.02-.015c-.492-.378-1.319-.376-1.86.002-.547.382-.609 1.015-.123 1.415l-.001.001 3.126 2.543-9.53.01h-.013c-.788.001-1.545.518-1.695 1.172-.154.665.38 1.217 1.2 1.22V8.9l4.83-.01-8.62 6.617-.034.025c-.813.622-1.075 1.658-.563 2.313.52.667 1.625.668 2.447.004L7.414 14s-.069.52-.063.831zm12.09 1.741c-.97.988-2.326 1.548-3.795 1.55-1.47.004-2.827-.552-3.797-1.538a4.51 4.51 0 0 1-1.036-1.622 4.282 4.282 0 0 1 .282-3.519 4.702 4.702 0 0 1 1.153-1.371c.942-.768 2.141-1.183 3.396-1.185 1.256-.002 2.455.41 3.398 1.175.48.391.87.854 1.152 1.367a4.28 4.28 0 0 1 .522 1.706 4.236 4.236 0 0 1-.239 1.811 4.54 4.54 0 0 1-1.035 1.626"/></svg></span><span class="vt-n">Blender</span></div><div class="vt-tool"><span class="tool-ic"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12.9288 4.2939 3.7997 2.1929c.1366.077.1415.2905 0 .3675l-4.515 2.6076a.4192.4192 0 0 1-.4246 0L7.274 6.8543c-.139-.0745-.1415-.293 0-.3675l3.7972-2.193V0L1.3758 5.5977V16.793l3.7177-2.1456v-4.3858c-.0025-.1565.1813-.2682.318-.1838l4.5148 2.6076a.4252.4252 0 0 1 .2136.3676v5.2127c.0025.1565-.1813.2682-.3179.1838l-3.7996-2.1929-3.7178 2.1457L12 24l9.6954-5.5977-3.7178-2.1457-3.7996 2.1929c-.1341.082-.3229-.0248-.3179-.1838V13.053c0-.1565.087-.2956.2136-.3676l4.5149-2.6076c.134-.082.3228.0224.3179.1838v4.3858l3.7177 2.1456V5.5977L12.9288 0Z"/></svg></span><span class="vt-n">Unity</span></div></div></div><div class="grp"><span class="k">AI and automation</span><div class="grp-row"><div class="vt-tool"><span class="tool-ic"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m4.7144 15.9555 4.7174-2.6471.079-.2307-.079-.1275h-.2307l-.7893-.0486-2.6956-.0729-2.3375-.0971-2.2646-.1214-.5707-.1215-.5343-.7042.0546-.3522.4797-.3218.686.0608 1.5179.1032 2.2767.1578 1.6514.0972 2.4468.255h.3886l.0546-.1579-.1336-.0971-.1032-.0972L6.973 9.8356l-2.55-1.6879-1.3356-.9714-.7225-.4918-.3643-.4614-.1578-1.0078.6557-.7225.8803.0607.2246.0607.8925.686 1.9064 1.4754 2.4893 1.8336.3643.3035.1457-.1032.0182-.0728-.164-.2733-1.3539-2.4467-1.445-2.4893-.6435-1.032-.17-.6194c-.0607-.255-.1032-.4674-.1032-.7285L6.287.1335 6.6997 0l.9957.1336.419.3642.6192 1.4147 1.0018 2.2282 1.5543 3.0296.4553.8985.2429.8318.091.255h.1579v-.1457l.1275-1.706.2368-2.0947.2307-2.6957.0789-.7589.3764-.9107.7468-.4918.5828.2793.4797.686-.0668.4433-.2853 1.8517-.5586 2.9021-.3643 1.9429h.2125l.2429-.2429.9835-1.3053 1.6514-2.0643.7286-.8196.85-.9046.5464-.4311h1.0321l.759 1.1293-.34 1.1657-1.0625 1.3478-.8804 1.1414-1.2628 1.7-.7893 1.36.0729.1093.1882-.0183 2.8535-.607 1.5421-.2794 1.8396-.3157.8318.3886.091.3946-.3278.8075-1.967.4857-2.3072.4614-3.4364.8136-.0425.0304.0486.0607 1.5482.1457.6618.0364h1.621l3.0175.2247.7892.522.4736.6376-.079.4857-1.2142.6193-1.6393-.3886-3.825-.9107-1.3113-.3279h-.1822v.1093l1.0929 1.0686 2.0035 1.8092 2.5075 2.3314.1275.5768-.3218.4554-.34-.0486-2.2039-1.6575-.85-.7468-1.9246-1.621h-.1275v.17l.4432.6496 2.3436 3.5214.1214 1.0807-.17.3521-.6071.2125-.6679-.1214-1.3721-1.9246L14.38 17.959l-1.1414-1.9428-.1397.079-.674 7.2552-.3156.3703-.7286.2793-.6071-.4614-.3218-.7468.3218-1.4753.3886-1.9246.3157-1.53.2853-1.9004.17-.6314-.0121-.0425-.1397.0182-1.4328 1.9672-2.1796 2.9446-1.7243 1.8456-.4128.164-.7164-.3704.0667-.6618.4008-.5889 2.386-3.0357 1.4389-1.882.929-1.0868-.0062-.1579h-.0546l-6.3385 4.1164-1.1293.1457-.4857-.4554.0608-.7467.2307-.2429 1.9064-1.3114Z"></path></svg></span><span class="vt-n">Claude Code</span></div><div class="vt-tool"><span class="tool-ic"><svg viewBox="0 0 48 48" fill="currentColor" aria-hidden="true"><path d="M27.6002 11L24 19.9654L20.4016 11H13.2012L6.00076 37C5.90425 37 15.0004 37 15.0004 37L24 25.3443L32.9996 37C32.9996 37 42.0958 37 41.9992 37L34.8006 11H27.6002Z"></path></svg></span><span class="vt-n">Magnific</span></div></div></div></div></div>
+  </section>
+
+  <section>
+    <h2>Gamification</h2>
+    <p class="muted">I studied Game Design and Digital Games at Unifacisa in 2018. Since then, I have also worked with game mechanics in products and brand activations. Projects include missions, rankings, memory games, and event experiences. You can play some of the demos here in the portfolio.</p>
+    <div class="cta-row"><a href="../cases/game-design/">See games and activations →</a></div>
+  </section>
+
+  <section>
+    <h2>Brands served</h2>
+  </section>
+</main>
+
+<section class="brands-strip" aria-label="Brands served">
+  <div class="marquee"><div class="marquee-track">
+    <img loading="lazy" src="../../assets/brands/pepsi.png" alt="Pepsi"><img loading="lazy" src="../../assets/brands/redbull.png" alt="Red Bull"><img loading="lazy" src="../../assets/brands/boticario.png" alt="O Boticário"><img loading="lazy" src="../../assets/brands/oracle.png" alt="Oracle"><img loading="lazy" src="../../assets/brands/americanas.png" alt="Americanas"><img loading="lazy" src="../../assets/brands/sicredi.png" alt="Sicredi"><img loading="lazy" src="../../assets/brands/midea.png" alt="Midea"><img loading="lazy" src="../../assets/brands/brisanet.png" alt="Brisanet"><img loading="lazy" src="../../assets/brands/condor.png" alt="Condor"><img loading="lazy" src="../../assets/brands/spaten.png" alt="Spaten"><img loading="lazy" src="../../assets/brands/maizena.png" alt="Maizena"><img loading="lazy" src="../../assets/brands/saobraz.png" alt="São Braz"><img loading="lazy" src="../../assets/brands/dilis.png" alt="Dilis">
+    <img loading="lazy" src="../../assets/brands/pepsi.png" alt="" aria-hidden="true"><img loading="lazy" src="../../assets/brands/redbull.png" alt="" aria-hidden="true"><img loading="lazy" src="../../assets/brands/boticario.png" alt="" aria-hidden="true"><img loading="lazy" src="../../assets/brands/oracle.png" alt="" aria-hidden="true"><img loading="lazy" src="../../assets/brands/americanas.png" alt="" aria-hidden="true"><img loading="lazy" src="../../assets/brands/sicredi.png" alt="" aria-hidden="true"><img loading="lazy" src="../../assets/brands/midea.png" alt="" aria-hidden="true"><img loading="lazy" src="../../assets/brands/brisanet.png" alt="" aria-hidden="true"><img loading="lazy" src="../../assets/brands/condor.png" alt="" aria-hidden="true"><img loading="lazy" src="../../assets/brands/spaten.png" alt="" aria-hidden="true"><img loading="lazy" src="../../assets/brands/maizena.png" alt="" aria-hidden="true"><img loading="lazy" src="../../assets/brands/saobraz.png" alt="" aria-hidden="true"><img loading="lazy" src="../../assets/brands/dilis.png" alt="" aria-hidden="true">
+  </div></div>
+</section>
+
+<section class="contact" style="--accent:#a98bf0"><div class="wrap"><div class="contact-card">
+  <h2>Let's talk?</h2>
+  <p class="contact-lede">Leave your email and a message.</p>
+
+  <form class="cta-form" novalidate>
+    <div class="fstep" data-step="1">
+      <label for="cta-email">Your email</label>
+      <input id="cta-email" type="email" name="email" placeholder="you@email.com" required autocomplete="email">
+      <button type="button" class="fnext">Write a message →</button>
+    </div>
+    <div class="fstep" data-step="2" hidden>
+      <label for="cta-msg">Message</label>
+      <textarea id="cta-msg" name="msg" rows="3" placeholder="What do you want to talk about?" required></textarea>
+      <button type="submit" class="fsend">Send message →</button>
+    </div>
+    <div class="fstep fdone" data-step="3" hidden>
+      <p class="col-cta">✓ Message sent. Thanks for reaching out!</p>
+    </div>
+    <p class="ferr" hidden>Could not send. Try again or reach me on WhatsApp.</p>
+  </form>
+
+  <div class="contact-socials">
+    <a class="social-btn" aria-label="LinkedIn" href="https://www.linkedin.com/in/clleytonbraga/" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+      <span class="social-label">LinkedIn</span></a>
+    <a class="social-btn" aria-label="Instagram" href="https://www.instagram.com/clleytonbraga" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+      <span class="social-label">Instagram</span></a>
+    <a class="social-btn" aria-label="WhatsApp" href="https://wa.me/5583996026085" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.885-9.885 9.885M20.52 3.449C18.24 1.245 15.24 0 12.045 0 5.463 0 .104 5.334.101 11.892c0 2.096.549 4.14 1.595 5.945L0 24l6.335-1.652a12.062 12.062 0 005.71 1.447h.005c6.582 0 11.945-5.335 11.948-11.896 0-3.176-1.24-6.165-3.495-8.411"/></svg>
+      <span class="social-label">WhatsApp</span></a>
+  </div>
+</div></div></section>
+
+<footer><div class="wrap">
+  Portfolio of <a href="https://www.linkedin.com/in/clleytonbraga/" target="_blank" rel="noopener">Cleyton Braga</a> | 2026
+</div></footer>
+
+<script>
+/* Form contato: 2 passos → envio (mesmo fluxo da home). */
+(function () {
+  var form = document.querySelector('.cta-form');
+  if (!form) return;
+  var steps = form.querySelectorAll('.fstep');
+  var show = function (n) { steps.forEach(function (s) { s.hidden = +s.dataset.step !== n; }); };
+  form.querySelector('.fnext').addEventListener('click', function () {
+    if (!form.email.checkValidity()) { form.email.reportValidity(); return; }
+    show(2); form.msg.focus();
+  });
+  // Mesmo endpoint da home: Google Apps Script → planilha "Leads - FOLIO" (aba Leads).
+  var CONTACT_ENDPOINT = 'https://script.google.com/macros/s/AKfycbzTiVAQ-NzWVucfDPs3YTJ1CJeAMYzyJPQptzP1RPahYZN6AXY9AHiqiNpwQKRWNgDWrA/exec';
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    if (!form.msg.value.trim()) { form.msg.reportValidity(); return; }
+    var btn = form.querySelector('.fsend'), err = form.querySelector('.ferr');
+    if (err) err.hidden = true;
+    btn.disabled = true; btn.textContent = 'Sending message…';
+    fetch(CONTACT_ENDPOINT, { method: 'POST', headers: { Accept: 'application/json' }, body: new FormData(form) })
+      .then(function (r) { if (!r.ok) throw 0; show(3); form.reset(); })
+      .catch(function () { btn.disabled = false; btn.textContent = 'Send message →'; if (err) err.hidden = false; });
+  });
+})();
+</script>
+</body>
+</html>
