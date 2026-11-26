@@ -1,11 +1,13 @@
 /* Portfólio Cleyton Braga — folha compartilhada. Editorial, escuro, sem dependências. */
+/* Marca cleytonbraga v1.1: Sora (SIL OFL 1.1) só no logotipo; acento por seção (regra de cores da marca). */
+@font-face { font-family: "Sora"; src: url("assets/fonts/Sora-Variable.woff2") format("woff2"); font-weight: 100 800; font-display: swap; }
 :root {
   --bg: #0c0d10;
   --panel: #15171c;
   --line: #23262e;
   --fg: #f2f3f5;
   --muted: #9aa0ac;
-  --accent: #6cff8f;            /* troque por marca do case se quiser */
+  --accent: #e3b341;            /* cor da seção 01; cada página define a sua */
   --max: 860px;
   --r: 14px;
   --r-soft: 24px;                       /* "shape soft" (rounded-3xl) p/ cards */
@@ -39,7 +41,22 @@ a:hover { text-decoration: underline; }
 /* home: nome neutro (a home tem várias cores, não uma só).
    internas: o nome herda o --accent da seção (a { color: var(--accent) }). */
 body.home .topbar .brand .name { color: var(--fg); }
-.topbar nav a { color: var(--muted); margin-left: 20px; font-size: 14px; }
+/* logotipo da marca: cleyton (700) + braga (400), Sora */
+.topbar .brand .name.lg { font-family: "Sora", system-ui, sans-serif; font-weight: 700; font-size: 20px; letter-spacing: -.04em; color: var(--fg); }
+.topbar .brand .name.lg span { font-weight: 400; }
+@media (max-width: 400px) { .topbar .brand .name.lg { font-size: 18px; } .topbar .btn-cv { padding-left: 10px; padding-right: 10px; } }
+.topbar .brand .name.lg:hover { text-decoration: none; }
+/* cursor da marca: só com mouse; na home cada coluna usa a cor dela */
+@media (pointer: fine) {
+  body.home, body.home * { cursor: url("assets/cursor/cursor-e3b341.svg") 2 2, auto; }
+  body.home .col[style*="#5fd49a"], body.home .col[style*="#5fd49a"] * { cursor: url("assets/cursor/cursor-5fd49a.svg") 2 2, auto; }
+  body.home .col[style*="#ec6a7f"], body.home .col[style*="#ec6a7f"] * { cursor: url("assets/cursor/cursor-ec6a7f.svg") 2 2, auto; }
+  body.home .col[style*="#eea25c"], body.home .col[style*="#eea25c"] * { cursor: url("assets/cursor/cursor-eea25c.svg") 2 2, auto; }
+  body.home .col[style*="#a98bf0"], body.home .col[style*="#a98bf0"] * { cursor: url("assets/cursor/cursor-a98bf0.svg") 2 2, auto; }
+  body.home a, body.home button, body.home a *, body.home button * { cursor: pointer !important; }
+  body.home input, body.home textarea { cursor: text !important; }
+}
+.topbar nav a { color: var(--muted); font-size: 14px; }
 
 /* Breadcrumbs das subpáginas — discreto: texto muted, sem pill nem borda */
 .crumbs .wrap { display: flex; align-items: center; gap: 12px; min-height: 38px; margin-top: 6px; max-width: none; flex-wrap: wrap; }
@@ -71,10 +88,9 @@ a.role:hover, a.role:focus-visible { color: var(--fg); text-decoration: none; }
   transition: border-color .15s, color .15s;
 }
 .btn-cv:hover { border-color: var(--accent); color: var(--accent) !important; text-decoration: none; }
-/* alinhamento consistente dos itens do topbar nas subpáginas (a home tem seu próprio gap:20) */
+/* alinhamento consistente dos itens do topbar (idioma + currículo, gap 8px em todas as páginas) */
 .btn-cv { height: 34px; display: inline-flex; align-items: center; }
-body:not(.home) .topbar nav { gap: 8px; }
-body:not(.home) .topbar nav a { margin-left: 0; }
+.topbar nav { display: flex; align-items: center; gap: 8px; flex-shrink: 0; }
 /* alternador de idioma (bolinha EN) — por ora só UI */
 .topbar .btn-lang { width: 34px; height: 34px; display: inline-grid; place-items: center; color: var(--fg); background: transparent; border: 1px solid var(--line); border-radius: 50%; font-weight: 600; font-size: 13px; line-height: 1; text-decoration: none; cursor: pointer; transition: border-color .15s, color .15s; }
 .topbar .btn-lang:hover { border-color: var(--accent); color: var(--accent); text-decoration: none; }
@@ -254,7 +270,6 @@ body.home { height: 100vh; overflow: hidden; display: flex; flex-direction: colu
 body.home .topbar { flex: 0 0 auto; }
 /* header full-bleed com 24px de margem lateral (não preso ao max-width de 860) */
 body.home .topbar .wrap { max-width: none; }
-body.home .topbar nav { display: flex; align-items: center; gap: 20px; }
 body.home .topbar .role { color: var(--muted); font-size: 13px; letter-spacing: .01em; }
 
 .cols { flex: 1 1 auto; display: flex; min-height: 0; }
@@ -644,11 +659,8 @@ body.home .topbar .role { color: var(--muted); font-size: 13px; letter-spacing: 
   .col.fixed .sec-head { position: absolute; top: 22px; left: 24px; margin: 0; z-index: 2; }
   .col.fixed .col-more { position: relative; z-index: 1; max-height: none; margin: 0; }
 
-  /* header mobile: nome à esquerda, Currículo à direita; LinkedIn oculto por ora */
-  .topbar nav a:not(.btn-cv):not(.btn-lang) { display: none; }
+  /* header mobile: logotipo à esquerda, idioma + currículo à direita */
   .topbar .name, .topbar .btn-cv { white-space: nowrap; }
-  body.home .topbar nav { gap: 8px; }
-  body.home .topbar nav a { margin-left: 0; }
 
   /* Dilis: galeria em tiles landscape (1 coluna) + footer centralizado */
   .gallery figure { aspect-ratio: 16 / 9; }
